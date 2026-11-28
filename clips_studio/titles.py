@@ -118,7 +118,8 @@ def _ai(streamer: str, source_title: str, transcript: str, style: str) -> dict |
         f"{STYLE_BRIEF.get(style, '')}\n"
         'Return JSON only: {"hook": "on-screen hook, max 6 words, no emoji", '
         '"title": "YouTube title, max 70 chars, at most 1 emoji, no hashtags, includes the streamer name"}. '
-        "Be accurate to the clip — never invent events. Curiosity beats description. No slurs."
+        "Be accurate to the clip — never invent events. Curiosity beats description. "
+        "No swear words or slurs in the hook or title (advertiser-friendly), even if the streamer swears."
     )
     return _groq(prompt) or _gemini(prompt)
 
