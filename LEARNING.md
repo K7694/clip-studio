@@ -1,15 +1,15 @@
 # 📈 clip-studio learning report
-_Updated 29 Nov 2026 13:34 IST — rewritten after every run._
+_Updated 29 Nov 2026 18:11 IST — rewritten after every run._
 
 - **Shorts uploaded:** 6  ·  measured (≥24 h old): 0
-- **Total views:** 8  ·  this month: 8 (goal 10,000)
+- **Total views:** 12  ·  this month: 12 (goal 10,000)
 - **Mode:** exploring — needs 6 measured Shorts before it starts favouring winners.
 
 ### Top Shorts
 
 | Views | Title | Streamer | Hook |
 |---|---|---|---|
-| 4 | [summit1g: Summit Crashout On Snipers #shorts](https://youtu.be/ipd9sMqQrG8) | summit1g | – |
+| 8 | [summit1g: Summit Crashout On Snipers #shorts](https://youtu.be/ipd9sMqQrG8) | summit1g | – |
 | 2 | [xQc Reacts to GTA 6 Forced Relationship 😲 #shorts](https://youtu.be/xCkH8yav9mc) | xQc | WAIT FOR IT… |
 | 2 | [Kai Cenat goes insane: 'Oh my god YO WHAT THE F*CK' 😱 #short](https://youtu.be/ZEJaaA7XItk) | Kai Cenat | viewer clip title |
 | 0 | [Buddha's Wild Wheel Talk in Contact 🎮 #shorts](https://youtu.be/UTPdrR0Wxig) | Buddha | streamer's own line |
