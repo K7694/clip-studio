@@ -2,13 +2,19 @@
  "used_ids": {
   "twitch:2854815565": 1795873393.4879153,
   "twitch:3249472081": 1795877111.6721368,
-  "twitch:395630095": 1795877114.5640945
+  "twitch:395630095": 1795877114.5640945,
+  "twitch:4064315905": 1795939472.0639186,
+  "twitch:64433754": 1795939475.1286294,
+  "twitch:311302491": 1795939477.5368452
  },
  "used_windows": {},
  "last_posted": {
   "summit1g": 1795873393.4879153,
   "xQc": 1795877111.6721368,
-  "Kai Cenat": 1795877114.5640945
+  "Kai Cenat": 1795877114.5640945,
+  "Buddha": 1795939472.0639186,
+  "CaseOh": 1795939475.1286294,
+  "Jynxzi": 1795939477.5368452
  },
  "uploads": [
   {
@@ -17,7 +23,15 @@
    "title": "summit1g: Summit Crashout On Snipers #shorts",
    "source": "https://www.twitch.tv/summit1g/clip/HyperEnchantingBubbleteaWTRuck-1gWddqvIijy9Qpxg",
    "publish_at": "2026-11-28T20:30:00+05:30",
-   "made": 1795873393
+   "made": 1795873393,
+   "stats": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 17.0,
+    "at": 1795939200
+   }
   },
   {
    "youtube": "xCkH8yav9mc",
@@ -32,7 +46,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 15.0,
+    "at": 1795939200
+   }
   },
   {
    "youtube": "ZEJaaA7XItk",
@@ -47,7 +69,60 @@
    "teaser": true,
    "layout": "facecam",
    "length": "20-35s",
+   "slot": "01:30",
+   "stats": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 12.0,
+    "at": 1795939200
+   }
+  },
+  {
+   "youtube": "UTPdrR0Wxig",
+   "streamer": "Buddha",
+   "title": "Buddha's Wild Wheel Talk in Contact 🎮 #shorts",
+   "hook": "We don't give up the wheel",
+   "source": "https://www.twitch.tv/buddha/clip/ZanyAgitatedBaconOptimizePrime-BdoOetRll14H65nO",
+   "publish_at": "2026-11-29T22:30:00+05:30",
+   "made": 1795939472,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "fill",
+   "length": "20-35s",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "fiCGNut33uo",
+   "streamer": "CaseOh",
+   "title": "CaseOh reacts to a wild shooter moment 🎮 #shorts",
+   "hook": "CaseOh's Epic Shooter Fail",
+   "source": "https://www.twitch.tv/caseoh_/clip/BlueBlitheMarjoramWoofer-ZSasg_aIiI5hO6pA",
+   "publish_at": "2026-11-30T01:30:00+05:30",
+   "made": 1795939475,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "20-35s",
    "slot": "01:30"
+  },
+  {
+   "youtube": "Zhp_pFiWYUc",
+   "streamer": "Jynxzi",
+   "title": "Jynxzi: NAH JYNXZI #shorts",
+   "hook": "WATCH TILL THE END",
+   "source": "https://www.twitch.tv/jynxzi/clip/LittleBombasticPangolinDoubleRainbow-85e1yrxtRC0l2Gra",
+   "publish_at": "2026-11-30T06:30:00+05:30",
+   "made": 1795939477,
+   "hook_style": "wait",
+   "packaging": "template",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "<20s",
+   "slot": "06:30"
   }
  ]
 }
