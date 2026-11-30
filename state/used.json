@@ -5,7 +5,10 @@
   "twitch:395630095": 1795877114.5640945,
   "twitch:4064315905": 1795939472.0639186,
   "twitch:64433754": 1795939475.1286294,
-  "twitch:311302491": 1795939477.5368452
+  "twitch:311302491": 1795939477.5368452,
+  "twitch:2591813706": 1796029936.1541967,
+  "twitch:723021576": 1796029939.125592,
+  "twitch:2765134031": 1796029941.7553592
  },
  "used_windows": {},
  "last_posted": {
@@ -14,7 +17,10 @@
   "Kai Cenat": 1795877114.5640945,
   "Buddha": 1795939472.0639186,
   "CaseOh": 1795939475.1286294,
-  "Jynxzi": 1795939477.5368452
+  "Jynxzi": 1795939477.5368452,
+  "shroud": 1796029936.1541967,
+  "Tarik": 1796029939.125592,
+  "Asmongold": 1796029941.7553592
  },
  "uploads": [
   {
@@ -29,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 21.7,
-    "at": 1795956082
+    "age_h": 42.1,
+    "at": 1796029565
    }
   },
   {
@@ -52,8 +58,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 19.7,
-    "at": 1795956082
+    "age_h": 40.1,
+    "at": 1796029565
    }
   },
   {
@@ -75,8 +81,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 16.7,
-    "at": 1795956082
+    "age_h": 37.1,
+    "at": 1796029565
    }
   },
   {
@@ -92,7 +98,15 @@
    "teaser": true,
    "layout": "fill",
    "length": "20-35s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 16.1,
+    "at": 1796029565
+   }
   },
   {
    "youtube": "fiCGNut33uo",
@@ -107,7 +121,15 @@
    "teaser": true,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 13.1,
+    "at": 1796029565
+   }
   },
   {
    "youtube": "Zhp_pFiWYUc",
@@ -122,6 +144,59 @@
    "teaser": false,
    "layout": "facecam",
    "length": "<20s",
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 8.1,
+    "at": 1796029565
+   }
+  },
+  {
+   "youtube": "82p85QOyBfg",
+   "streamer": "shroud",
+   "title": "Shroud's Wild Bed Jump Moment 😲 #shorts",
+   "hook": "Shroud Reacts to Crazy Bed Jump",
+   "source": "https://www.twitch.tv/shroud/clip/AliveNastySkunkJKanStyle-hejXz2Fr-1lB6US5",
+   "publish_at": "2026-11-30T22:30:00+05:30",
+   "made": 1796029936,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "uAv4B1cp7bw",
+   "streamer": "Tarik",
+   "title": "Tarik's Epic One‑Shot Chamber Reaction! 🎮 #shorts",
+   "hook": "TARIK SHOCKED BY ONE‑SHOT CHAMBER",
+   "source": "https://www.twitch.tv/tarik/clip/ColdBreakablePlumage4Head-trWwUxQwQyJY5Fu2",
+   "publish_at": "2026-12-01T01:30:00+05:30",
+   "made": 1796029939,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "01:30"
+  },
+  {
+   "youtube": "GdlGBa76CsY",
+   "streamer": "Asmongold",
+   "title": "Asmongold Reacts to Car Crash While Reading Chat 😲 #shorts",
+   "hook": "WAIT FOR HER REACTION",
+   "source": "https://www.twitch.tv/zackrawrr/clip/SleepyShakingKleeEagleEye-acAHcBoJm_B5sVBV",
+   "publish_at": "2026-12-01T06:30:00+05:30",
+   "made": 1796029941,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "50s+",
    "slot": "06:30"
   }
  ]
