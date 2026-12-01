@@ -11,7 +11,8 @@
   "twitch:2765134031": 1796029941.7553592,
   "twitch:242684535": 1796143891.7761383,
   "twitch:621677924": 1796143895.622261,
-  "twitch:3745978756": 1796143898.4578738
+  "twitch:3745978756": 1796143898.4578738,
+  "twitch:1755862306": 1796162580.0192077
  },
  "used_windows": {},
  "last_posted": {
@@ -19,7 +20,7 @@
   "xQc": 1796143898.4578738,
   "Kai Cenat": 1795877114.5640945,
   "Buddha": 1795939472.0639186,
-  "CaseOh": 1795939475.1286294,
+  "CaseOh": 1796162580.0192077,
   "Jynxzi": 1795939477.5368452,
   "shroud": 1796029936.1541967,
   "Tarik": 1796029939.125592,
@@ -35,12 +36,12 @@
    "publish_at": "2026-11-28T20:30:00+05:30",
    "made": 1795873393,
    "stats": {
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 73.7,
-    "at": 1796143379
+    "age_h": 79.0,
+    "at": 1796162413
    },
    "views_48h": 8,
    "retention": {
@@ -67,8 +68,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 71.7,
-    "at": 1796143379
+    "age_h": 77.0,
+    "at": 1796162413
    },
    "views_48h": 2,
    "retention": {
@@ -95,8 +96,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 68.7,
-    "at": 1796143379
+    "age_h": 74.0,
+    "at": 1796162413
    },
    "views_48h": 2,
    "retention": {
@@ -123,9 +124,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 47.7,
-    "at": 1796143379
-   }
+    "age_h": 53.0,
+    "at": 1796162413
+   },
+   "views_48h": 0
   },
   {
    "youtube": "fiCGNut33uo",
@@ -146,9 +148,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 44.7,
-    "at": 1796143379
-   }
+    "age_h": 50.0,
+    "at": 1796162413
+   },
+   "views_48h": 0
   },
   {
    "youtube": "Zhp_pFiWYUc",
@@ -169,8 +172,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 39.7,
-    "at": 1796143379
+    "age_h": 45.0,
+    "at": 1796162413
    }
   },
   {
@@ -192,8 +195,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 23.7,
-    "at": 1796143379
+    "age_h": 29.0,
+    "at": 1796162413
    }
   },
   {
@@ -215,8 +218,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 20.7,
-    "at": 1796143379
+    "age_h": 26.0,
+    "at": 1796162413
    }
   },
   {
@@ -234,12 +237,12 @@
    "length": "50s+",
    "slot": "06:30",
    "stats": {
-    "views": 9,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 15.7,
-    "at": 1796143379
+    "age_h": 21.0,
+    "at": 1796162413
    }
   },
   {
@@ -255,7 +258,15 @@
    "teaser": true,
    "layout": "fill",
    "length": "20-35s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 2.0,
+    "at": 1796162413
+   }
   },
   {
    "youtube": "oVVzY73sHBM",
@@ -286,6 +297,21 @@
    "layout": "facecam",
    "length": "35-50s",
    "slot": "22:30"
+  },
+  {
+   "youtube": "Ggn5zNSLEGM",
+   "streamer": "CaseOh",
+   "title": "CaseOh Explains the Forbidden 'Keys' 🔥 #shorts",
+   "hook": "What Happens When Keys Talk?",
+   "source": "https://www.twitch.tv/caseoh_/clip/VibrantFuriousPeafowlYouWHY-CoHmLyrFXizUA77c",
+   "publish_at": "2026-12-03T01:30:00+05:30",
+   "made": 1796162580,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "fill",
+   "length": "35-50s",
+   "slot": "01:30"
   }
  ]
 }
