@@ -8,19 +8,23 @@
   "twitch:311302491": 1795939477.5368452,
   "twitch:2591813706": 1796029936.1541967,
   "twitch:723021576": 1796029939.125592,
-  "twitch:2765134031": 1796029941.7553592
+  "twitch:2765134031": 1796029941.7553592,
+  "twitch:242684535": 1796143891.7761383,
+  "twitch:621677924": 1796143895.622261,
+  "twitch:3745978756": 1796143898.4578738
  },
  "used_windows": {},
  "last_posted": {
-  "summit1g": 1795873393.4879153,
-  "xQc": 1795877111.6721368,
+  "summit1g": 1796143891.7761383,
+  "xQc": 1796143898.4578738,
   "Kai Cenat": 1795877114.5640945,
   "Buddha": 1795939472.0639186,
   "CaseOh": 1795939475.1286294,
   "Jynxzi": 1795939477.5368452,
   "shroud": 1796029936.1541967,
   "Tarik": 1796029939.125592,
-  "Asmongold": 1796029941.7553592
+  "Asmongold": 1796029941.7553592,
+  "Stable Ronaldo": 1796143895.622261
  },
  "uploads": [
   {
@@ -35,8 +39,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 47.5,
-    "at": 1796049149
+    "age_h": 73.7,
+    "at": 1796143379
+   },
+   "views_48h": 8,
+   "retention": {
+    "avg_pct": 55.39999999999999,
+    "avg_sec": 29.0
    }
   },
   {
@@ -58,8 +67,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 45.5,
-    "at": 1796049149
+    "age_h": 71.7,
+    "at": 1796143379
+   },
+   "views_48h": 2,
+   "retention": {
+    "avg_pct": 46.32,
+    "avg_sec": 14.0
    }
   },
   {
@@ -81,8 +95,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 42.5,
-    "at": 1796049149
+    "age_h": 68.7,
+    "at": 1796143379
+   },
+   "views_48h": 2,
+   "retention": {
+    "avg_pct": 100.86,
+    "avg_sec": 22.0
    }
   },
   {
@@ -104,8 +123,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 21.5,
-    "at": 1796049149
+    "age_h": 47.7,
+    "at": 1796143379
    }
   },
   {
@@ -127,8 +146,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 18.5,
-    "at": 1796049149
+    "age_h": 44.7,
+    "at": 1796143379
    }
   },
   {
@@ -150,8 +169,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 13.5,
-    "at": 1796049149
+    "age_h": 39.7,
+    "at": 1796143379
    }
   },
   {
@@ -167,7 +186,15 @@
    "teaser": true,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 23.7,
+    "at": 1796143379
+   }
   },
   {
    "youtube": "uAv4B1cp7bw",
@@ -182,7 +209,15 @@
    "teaser": true,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 20.7,
+    "at": 1796143379
+   }
   },
   {
    "youtube": "GdlGBa76CsY",
@@ -197,7 +232,60 @@
    "teaser": true,
    "layout": "facecam",
    "length": "50s+",
+   "slot": "06:30",
+   "stats": {
+    "views": 9,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 15.7,
+    "at": 1796143379
+   }
+  },
+  {
+   "youtube": "Bml0o15dfDQ",
+   "streamer": "summit1g",
+   "title": "summit1g’s Crazy Dodge Play – Epic Reaction 😲 #shorts",
+   "hook": "Wait for the insane dodge!",
+   "source": "https://www.twitch.tv/summit1g/clip/PolishedNurturingRabbitWoofer-Pl8D7emixfm7_o2F",
+   "publish_at": "2026-12-02T01:30:00+05:30",
+   "made": 1796143891,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "fill",
+   "length": "20-35s",
+   "slot": "01:30"
+  },
+  {
+   "youtube": "oVVzY73sHBM",
+   "streamer": "Stable Ronaldo",
+   "title": "Stable Ronaldo's Wild Encounter with Chief Keith 🤯 #shorts",
+   "hook": "What Happens When Chief Keith Appears",
+   "source": "https://www.twitch.tv/stableronaldo/clip/SmoothArbitraryTaroEagleEye-svizDiA6N_wZVavI",
+   "publish_at": "2026-12-02T06:30:00+05:30",
+   "made": 1796143895,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "fill",
+   "length": "20-35s",
    "slot": "06:30"
+  },
+  {
+   "youtube": "8gtTwDsVDtY",
+   "streamer": "xQc",
+   "title": "xQc Reacts to GTA6's Crazy 300 Kill Challenge 🤯 #shorts",
+   "hook": "What Happens When You Kill 300?",
+   "source": "https://www.twitch.tv/xqc/clip/BoldAbstemiousMagpieAMPTropPunch-PkCLG_WxQCd6Kna-",
+   "publish_at": "2026-12-02T22:30:00+05:30",
+   "made": 1796143898,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "35-50s",
+   "slot": "22:30"
   }
  ]
 }
