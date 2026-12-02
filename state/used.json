@@ -12,13 +12,16 @@
   "twitch:242684535": 1796143891.7761383,
   "twitch:621677924": 1796143895.622261,
   "twitch:3745978756": 1796143898.4578738,
-  "twitch:1755862306": 1796162580.0192077
+  "twitch:1755862306": 1796162580.0192077,
+  "twitch:2477137212": 1796249545.7204745,
+  "twitch:32332691": 1796249548.6090872,
+  "twitch:3484008263": 1796249551.2564678
  },
  "used_windows": {},
  "last_posted": {
-  "summit1g": 1796143891.7761383,
-  "xQc": 1796143898.4578738,
-  "Kai Cenat": 1795877114.5640945,
+  "summit1g": 1796249548.6090872,
+  "xQc": 1796249545.7204745,
+  "Kai Cenat": 1796249551.2564678,
   "Buddha": 1795939472.0639186,
   "CaseOh": 1796162580.0192077,
   "Jynxzi": 1795939477.5368452,
@@ -40,8 +43,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 79.0,
-    "at": 1796162413
+    "age_h": 103.2,
+    "at": 1796249342
    },
    "views_48h": 8,
    "retention": {
@@ -68,8 +71,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 77.0,
-    "at": 1796162413
+    "age_h": 101.2,
+    "at": 1796249342
    },
    "views_48h": 2,
    "retention": {
@@ -96,8 +99,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 74.0,
-    "at": 1796162413
+    "age_h": 98.2,
+    "at": 1796249342
    },
    "views_48h": 2,
    "retention": {
@@ -124,8 +127,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 53.0,
-    "at": 1796162413
+    "age_h": 77.2,
+    "at": 1796249342
    },
    "views_48h": 0
   },
@@ -148,8 +151,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 50.0,
-    "at": 1796162413
+    "age_h": 74.2,
+    "at": 1796249342
    },
    "views_48h": 0
   },
@@ -172,9 +175,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 45.0,
-    "at": 1796162413
-   }
+    "age_h": 69.2,
+    "at": 1796249342
+   },
+   "views_48h": 0
   },
   {
    "youtube": "82p85QOyBfg",
@@ -191,13 +195,14 @@
    "length": "20-35s",
    "slot": "22:30",
    "stats": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 29.0,
-    "at": 1796162413
-   }
+    "age_h": 53.2,
+    "at": 1796249342
+   },
+   "views_48h": 1
   },
   {
    "youtube": "uAv4B1cp7bw",
@@ -218,9 +223,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 26.0,
-    "at": 1796162413
-   }
+    "age_h": 50.2,
+    "at": 1796249342
+   },
+   "views_48h": 0
   },
   {
    "youtube": "GdlGBa76CsY",
@@ -237,12 +243,16 @@
    "length": "50s+",
    "slot": "06:30",
    "stats": {
-    "views": 12,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 21.0,
-    "at": 1796162413
+    "age_h": 45.2,
+    "at": 1796249342
+   },
+   "retention": {
+    "avg_pct": 52.910000000000004,
+    "avg_sec": 29.0
    }
   },
   {
@@ -264,8 +274,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 2.0,
-    "at": 1796162413
+    "age_h": 26.2,
+    "at": 1796249342
    }
   },
   {
@@ -281,7 +291,15 @@
    "teaser": false,
    "layout": "fill",
    "length": "20-35s",
-   "slot": "06:30"
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 21.2,
+    "at": 1796249342
+   }
   },
   {
    "youtube": "8gtTwDsVDtY",
@@ -296,7 +314,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "35-50s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 5.2,
+    "at": 1796249342
+   }
   },
   {
    "youtube": "Ggn5zNSLEGM",
@@ -311,6 +337,59 @@
    "teaser": false,
    "layout": "fill",
    "length": "35-50s",
+   "slot": "01:30",
+   "stats": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 2.2,
+    "at": 1796249342
+   }
+  },
+  {
+   "youtube": "EnAI81g34Nc",
+   "streamer": "xQc",
+   "title": "xQc Explains Why He Always Lies 🤔 #shorts",
+   "hook": "Why He Lies On Stream",
+   "source": "https://www.twitch.tv/xqc/clip/EmpathicOilyAnteaterFUNgineer-P71qHsy1neFuniYL",
+   "publish_at": "2026-12-03T06:30:00+05:30",
+   "made": 1796249545,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "35-50s",
+   "slot": "06:30"
+  },
+  {
+   "youtube": "yHSCV6ZcqWA",
+   "streamer": "summit1g",
+   "title": "summit1g's Epic Reaction to Felstriker Drop! 🔥 #shorts",
+   "hook": "WAIT FOR HIS REACTION",
+   "source": "https://www.twitch.tv/summit1g/clip/SolidShyAnisePanicBasket-pQqsHluK4XsnYq8j",
+   "publish_at": "2026-12-03T22:30:00+05:30",
+   "made": 1796249548,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "50s+",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "B_gA3jwmQxE",
+   "streamer": "Kai Cenat",
+   "title": "Kai Cenat Wants to Be Tone Ambassador 😂 #shorts",
+   "hook": "I want to be ambassador!",
+   "source": "https://www.twitch.tv/kaicenat/clip/PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
+   "publish_at": "2026-12-04T01:30:00+05:30",
+   "made": 1796249551,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "20-35s",
    "slot": "01:30"
   }
  ]
