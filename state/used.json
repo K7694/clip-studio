@@ -15,7 +15,8 @@
   "twitch:1755862306": 1796162580.0192077,
   "twitch:2477137212": 1796249545.7204745,
   "twitch:32332691": 1796249548.6090872,
-  "twitch:3484008263": 1796249551.2564678
+  "twitch:3484008263": 1796249551.2564678,
+  "twitch:2930484154": 1796267636.7415335
  },
  "used_windows": {},
  "last_posted": {
@@ -27,7 +28,7 @@
   "Jynxzi": 1795939477.5368452,
   "shroud": 1796029936.1541967,
   "Tarik": 1796029939.125592,
-  "Asmongold": 1796029941.7553592,
+  "Asmongold": 1796267636.7415335,
   "Stable Ronaldo": 1796143895.622261
  },
  "uploads": [
@@ -39,12 +40,12 @@
    "publish_at": "2026-11-28T20:30:00+05:30",
    "made": 1795873393,
    "stats": {
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 103.2,
-    "at": 1796249342
+    "age_h": 108.2,
+    "at": 1796267545
    },
    "views_48h": 8,
    "retention": {
@@ -71,8 +72,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 101.2,
-    "at": 1796249342
+    "age_h": 106.2,
+    "at": 1796267545
    },
    "views_48h": 2,
    "retention": {
@@ -99,8 +100,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 98.2,
-    "at": 1796249342
+    "age_h": 103.2,
+    "at": 1796267545
    },
    "views_48h": 2,
    "retention": {
@@ -127,8 +128,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 77.2,
-    "at": 1796249342
+    "age_h": 82.2,
+    "at": 1796267545
    },
    "views_48h": 0
   },
@@ -151,8 +152,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 74.2,
-    "at": 1796249342
+    "age_h": 79.2,
+    "at": 1796267545
    },
    "views_48h": 0
   },
@@ -175,8 +176,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 69.2,
-    "at": 1796249342
+    "age_h": 74.2,
+    "at": 1796267545
    },
    "views_48h": 0
   },
@@ -199,8 +200,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 53.2,
-    "at": 1796249342
+    "age_h": 58.2,
+    "at": 1796267545
    },
    "views_48h": 1
   },
@@ -223,8 +224,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 50.2,
-    "at": 1796249342
+    "age_h": 55.2,
+    "at": 1796267545
    },
    "views_48h": 0
   },
@@ -247,13 +248,14 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 45.2,
-    "at": 1796249342
+    "age_h": 50.2,
+    "at": 1796267545
    },
    "retention": {
     "avg_pct": 52.910000000000004,
     "avg_sec": 29.0
-   }
+   },
+   "views_48h": 28
   },
   {
    "youtube": "Bml0o15dfDQ",
@@ -274,8 +276,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 26.2,
-    "at": 1796249342
+    "age_h": 31.2,
+    "at": 1796267545
    }
   },
   {
@@ -297,8 +299,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 21.2,
-    "at": 1796249342
+    "age_h": 26.2,
+    "at": 1796267545
    }
   },
   {
@@ -320,8 +322,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 5.2,
-    "at": 1796249342
+    "age_h": 10.2,
+    "at": 1796267545
    }
   },
   {
@@ -339,12 +341,12 @@
    "length": "35-50s",
    "slot": "01:30",
    "stats": {
-    "views": 4,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 2.2,
-    "at": 1796249342
+    "age_h": 7.2,
+    "at": 1796267545
    }
   },
   {
@@ -360,7 +362,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "35-50s",
-   "slot": "06:30"
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 2.2,
+    "at": 1796267545
+   }
   },
   {
    "youtube": "yHSCV6ZcqWA",
@@ -391,6 +401,21 @@
    "layout": "facecam",
    "length": "20-35s",
    "slot": "01:30"
+  },
+  {
+   "youtube": "2VnAQEZnaBM",
+   "streamer": "Asmongold",
+   "title": "Asmongold's Brutal Take on Aussie Killers 😱 #shorts",
+   "hook": "Wait for his reaction",
+   "source": "https://www.twitch.tv/zackrawrr/clip/NaiveSpoopyPterodactylNinjaGrumpy-Wi0bfxqEmAgRsaft",
+   "publish_at": "2026-12-04T06:30:00+05:30",
+   "made": 1796267636,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "06:30"
   }
  ]
 }
