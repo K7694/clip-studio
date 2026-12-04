@@ -16,19 +16,22 @@
   "twitch:2477137212": 1796249545.7204745,
   "twitch:32332691": 1796249548.6090872,
   "twitch:3484008263": 1796249551.2564678,
-  "twitch:2930484154": 1796267636.7415335
+  "twitch:2930484154": 1796267636.7415335,
+  "twitch:743522209": 1796348198.0672655,
+  "twitch:2228902002": 1796348201.3193598,
+  "twitch:1564284082": 1796348203.3005197
  },
  "used_windows": {},
  "last_posted": {
   "summit1g": 1796249548.6090872,
   "xQc": 1796249545.7204745,
-  "Kai Cenat": 1796249551.2564678,
-  "Buddha": 1795939472.0639186,
+  "Kai Cenat": 1796348201.3193598,
+  "Buddha": 1796348203.3005197,
   "CaseOh": 1796162580.0192077,
   "Jynxzi": 1795939477.5368452,
   "shroud": 1796029936.1541967,
   "Tarik": 1796029939.125592,
-  "Asmongold": 1796267636.7415335,
+  "Asmongold": 1796348198.0672655,
   "Stable Ronaldo": 1796143895.622261
  },
  "uploads": [
@@ -44,13 +47,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 108.2,
-    "at": 1796267545
+    "age_h": 130.5,
+    "at": 1796347933
    },
    "views_48h": 8,
    "retention": {
-    "avg_pct": 55.39999999999999,
-    "avg_sec": 29.0
+    "avg_pct": 23.26,
+    "avg_sec": 12.0
    }
   },
   {
@@ -72,8 +75,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 106.2,
-    "at": 1796267545
+    "age_h": 128.5,
+    "at": 1796347933
    },
    "views_48h": 2,
    "retention": {
@@ -100,8 +103,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 103.2,
-    "at": 1796267545
+    "age_h": 125.5,
+    "at": 1796347933
    },
    "views_48h": 2,
    "retention": {
@@ -128,8 +131,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 82.2,
-    "at": 1796267545
+    "age_h": 104.5,
+    "at": 1796347933
    },
    "views_48h": 0
   },
@@ -152,8 +155,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 79.2,
-    "at": 1796267545
+    "age_h": 101.5,
+    "at": 1796347933
    },
    "views_48h": 0
   },
@@ -172,12 +175,12 @@
    "length": "<20s",
    "slot": "06:30",
    "stats": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 74.2,
-    "at": 1796267545
+    "age_h": 96.5,
+    "at": 1796347933
    },
    "views_48h": 0
   },
@@ -200,8 +203,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 58.2,
-    "at": 1796267545
+    "age_h": 80.5,
+    "at": 1796347933
    },
    "views_48h": 1
   },
@@ -224,8 +227,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 55.2,
-    "at": 1796267545
+    "age_h": 77.5,
+    "at": 1796347933
    },
    "views_48h": 0
   },
@@ -248,12 +251,12 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 50.2,
-    "at": 1796267545
+    "age_h": 72.5,
+    "at": 1796347933
    },
    "retention": {
-    "avg_pct": 52.910000000000004,
-    "avg_sec": 29.0
+    "avg_pct": 49.03,
+    "avg_sec": 27.0
    },
    "views_48h": 28
   },
@@ -276,9 +279,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 31.2,
-    "at": 1796267545
-   }
+    "age_h": 53.5,
+    "at": 1796347933
+   },
+   "views_48h": 0
   },
   {
    "youtube": "oVVzY73sHBM",
@@ -299,9 +303,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 26.2,
-    "at": 1796267545
-   }
+    "age_h": 48.5,
+    "at": 1796347933
+   },
+   "views_48h": 0
   },
   {
    "youtube": "8gtTwDsVDtY",
@@ -318,12 +323,12 @@
    "length": "35-50s",
    "slot": "22:30",
    "stats": {
-    "views": 1,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 10.2,
-    "at": 1796267545
+    "age_h": 32.5,
+    "at": 1796347933
    }
   },
   {
@@ -341,12 +346,12 @@
    "length": "35-50s",
    "slot": "01:30",
    "stats": {
-    "views": 20,
-    "likes": 0,
+    "views": 60,
+    "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 7.2,
-    "at": 1796267545
+    "age_h": 29.5,
+    "at": 1796347933
    }
   },
   {
@@ -368,8 +373,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 2.2,
-    "at": 1796267545
+    "age_h": 24.5,
+    "at": 1796347933
    }
   },
   {
@@ -385,7 +390,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "50s+",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 8.5,
+    "at": 1796347933
+   }
   },
   {
    "youtube": "B_gA3jwmQxE",
@@ -400,7 +413,15 @@
    "teaser": true,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 5.5,
+    "at": 1796347933
+   }
   },
   {
    "youtube": "2VnAQEZnaBM",
@@ -415,6 +436,59 @@
    "teaser": false,
    "layout": "facecam",
    "length": "20-35s",
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 0.5,
+    "at": 1796347933
+   }
+  },
+  {
+   "youtube": "JxMaXFGy12g",
+   "streamer": "Asmongold",
+   "title": "Asmongold talks trans chill effect 🤔 #shorts",
+   "hook": "Asmongold Discusses Trans Chill Effect",
+   "source": "https://www.twitch.tv/zackrawrr/clip/SingleTameArmadilloFrankerZ-MsLo6nIl0JNx6IbR",
+   "publish_at": "2026-12-04T22:30:00+05:30",
+   "made": 1796348198,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "<20s",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "Iz4Wvcq24_U",
+   "streamer": "Kai Cenat",
+   "title": "Kai Cenat's 500k Panic: What He Chooses! #shorts",
+   "hook": "WAIT FOR HIS REACTION",
+   "source": "https://www.twitch.tv/kaicenat/clip/ImpartialDifferentSwordPJSalt-ABHS8ykaYRatR_VW",
+   "publish_at": "2026-12-05T01:30:00+05:30",
+   "made": 1796348201,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "01:30"
+  },
+  {
+   "youtube": "iKFBVvKW6Oo",
+   "streamer": "Buddha",
+   "title": "Buddha reacts: That's your clown voice 😂 #shorts",
+   "hook": "That's your clown voice",
+   "source": "https://www.twitch.tv/buddha/clip/CrypticSleepyPandaCorgiDerp-8YPg_2Tr1E4ZF30-",
+   "publish_at": "2026-12-05T06:30:00+05:30",
+   "made": 1796348203,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "fill",
+   "length": "<20s",
    "slot": "06:30"
   }
  ]
