@@ -1,15 +1,15 @@
 # 📈 clip-studio learning report
-_Updated 05 Dec 2026 14:07 IST — rewritten after every run._
+_Updated 05 Dec 2026 18:10 IST — rewritten after every run._
 
 - **Shorts uploaded:** 23  ·  measured (≥24 h old): 17
-- **Total views:** 161  ·  this month: 143 (goal 10,000)
+- **Total views:** 162  ·  this month: 144 (goal 10,000)
 - **Mode:** learning — favours what's working, still tries something new every day.
 
 ### Top Shorts
 
 | Views | Title | Streamer | Hook |
 |---|---|---|---|
-| 95 | [CaseOh Explains the Forbidden 'Keys' 🔥 #shorts](https://youtu.be/Ggn5zNSLEGM) | CaseOh | viewer clip title |
+| 96 | [CaseOh Explains the Forbidden 'Keys' 🔥 #shorts](https://youtu.be/Ggn5zNSLEGM) | CaseOh | viewer clip title |
 | 32 | [Asmongold Reacts to Car Crash While Reading Chat 😲 #shorts](https://youtu.be/GdlGBa76CsY) | Asmongold | WAIT FOR IT… |
 | 11 | [summit1g: Summit Crashout On Snipers #shorts](https://youtu.be/ipd9sMqQrG8) | summit1g | – |
 | 8 | [xQc Reacts to GTA6's Crazy 300 Kill Challenge 🤯 #shorts](https://youtu.be/8gtTwDsVDtY) | xQc | viewer clip title |
