@@ -19,15 +19,18 @@
   "twitch:2930484154": 1796267636.7415335,
   "twitch:743522209": 1796348198.0672655,
   "twitch:2228902002": 1796348201.3193598,
-  "twitch:1564284082": 1796348203.3005197
+  "twitch:1564284082": 1796348203.3005197,
+  "twitch:1682617473": 1796459856.123447,
+  "twitch:2473411755": 1796459858.5058877,
+  "twitch:2171250070": 1796459862.4191203
  },
  "used_windows": {},
  "last_posted": {
-  "summit1g": 1796249548.6090872,
-  "xQc": 1796249545.7204745,
+  "summit1g": 1796459862.4191203,
+  "xQc": 1796459856.123447,
   "Kai Cenat": 1796348201.3193598,
   "Buddha": 1796348203.3005197,
-  "CaseOh": 1796162580.0192077,
+  "CaseOh": 1796459858.5058877,
   "Jynxzi": 1795939477.5368452,
   "shroud": 1796029936.1541967,
   "Tarik": 1796029939.125592,
@@ -47,8 +50,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 130.5,
-    "at": 1796347933
+    "age_h": 161.5,
+    "at": 1796459448
    },
    "views_48h": 8,
    "retention": {
@@ -75,8 +78,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 128.5,
-    "at": 1796347933
+    "age_h": 159.5,
+    "at": 1796459448
    },
    "views_48h": 2,
    "retention": {
@@ -99,12 +102,12 @@
    "length": "20-35s",
    "slot": "01:30",
    "stats": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 125.5,
-    "at": 1796347933
+    "age_h": 156.5,
+    "at": 1796459448
    },
    "views_48h": 2,
    "retention": {
@@ -131,8 +134,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 104.5,
-    "at": 1796347933
+    "age_h": 135.5,
+    "at": 1796459448
    },
    "views_48h": 0
   },
@@ -155,8 +158,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 101.5,
-    "at": 1796347933
+    "age_h": 132.5,
+    "at": 1796459448
    },
    "views_48h": 0
   },
@@ -179,10 +182,14 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 96.5,
-    "at": 1796347933
+    "age_h": 127.5,
+    "at": 1796459448
    },
-   "views_48h": 0
+   "views_48h": 0,
+   "retention": {
+    "avg_pct": 73.79,
+    "avg_sec": 8.0
+   }
   },
   {
    "youtube": "82p85QOyBfg",
@@ -203,10 +210,14 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 80.5,
-    "at": 1796347933
+    "age_h": 111.5,
+    "at": 1796459448
    },
-   "views_48h": 1
+   "views_48h": 1,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
+   }
   },
   {
    "youtube": "uAv4B1cp7bw",
@@ -227,8 +238,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 77.5,
-    "at": 1796347933
+    "age_h": 108.5,
+    "at": 1796459448
    },
    "views_48h": 0
   },
@@ -247,12 +258,12 @@
    "length": "50s+",
    "slot": "06:30",
    "stats": {
-    "views": 28,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 72.5,
-    "at": 1796347933
+    "age_h": 103.5,
+    "at": 1796459448
    },
    "retention": {
     "avg_pct": 49.03,
@@ -279,8 +290,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 53.5,
-    "at": 1796347933
+    "age_h": 84.5,
+    "at": 1796459448
    },
    "views_48h": 0
   },
@@ -303,8 +314,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 48.5,
-    "at": 1796347933
+    "age_h": 79.5,
+    "at": 1796459448
    },
    "views_48h": 0
   },
@@ -323,12 +334,17 @@
    "length": "35-50s",
    "slot": "22:30",
    "stats": {
-    "views": 5,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 32.5,
-    "at": 1796347933
+    "age_h": 63.5,
+    "at": 1796459448
+   },
+   "views_48h": 8,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -346,12 +362,17 @@
    "length": "35-50s",
    "slot": "01:30",
    "stats": {
-    "views": 60,
+    "views": 95,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 29.5,
-    "at": 1796347933
+    "age_h": 60.5,
+    "at": 1796459448
+   },
+   "views_48h": 95,
+   "retention": {
+    "avg_pct": 26.890000000000004,
+    "avg_sec": 9.0
    }
   },
   {
@@ -373,8 +394,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 24.5,
-    "at": 1796347933
+    "age_h": 55.5,
+    "at": 1796459448
+   },
+   "views_48h": 0,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -392,12 +418,12 @@
    "length": "50s+",
    "slot": "22:30",
    "stats": {
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 8.5,
-    "at": 1796347933
+    "age_h": 39.5,
+    "at": 1796459448
    }
   },
   {
@@ -419,8 +445,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 5.5,
-    "at": 1796347933
+    "age_h": 36.5,
+    "at": 1796459448
    }
   },
   {
@@ -442,8 +468,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 0.5,
-    "at": 1796347933
+    "age_h": 31.5,
+    "at": 1796459448
    }
   },
   {
@@ -459,7 +485,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "<20s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 15.5,
+    "at": 1796459448
+   }
   },
   {
    "youtube": "Iz4Wvcq24_U",
@@ -474,7 +508,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 12.5,
+    "at": 1796459448
+   }
   },
   {
    "youtube": "iKFBVvKW6Oo",
@@ -489,6 +531,59 @@
    "teaser": false,
    "layout": "fill",
    "length": "<20s",
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 7.5,
+    "at": 1796459448
+   }
+  },
+  {
+   "youtube": "eK6yPq8HCDo",
+   "streamer": "xQc",
+   "title": "xQc slams NoPixel co-owner over wild rant 😲 #shorts",
+   "hook": "xQc reacts to NoPixel drama",
+   "source": "https://www.twitch.tv/xqc/clip/InquisitiveRelievedCucumberBCouch-xHtmHIMqn9T2iypq",
+   "publish_at": "2026-12-05T22:30:00+05:30",
+   "made": 1796459856,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "50s+",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "hSPIUNf5rNE",
+   "streamer": "CaseOh",
+   "title": "CaseOh dies after 20-foot tall surprise 😱 #shorts",
+   "hook": "20-foot tall surprise!",
+   "source": "https://www.twitch.tv/caseoh_/clip/UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_",
+   "publish_at": "2026-12-06T01:30:00+05:30",
+   "made": 1796459858,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "<20s",
+   "slot": "01:30"
+  },
+  {
+   "youtube": "G09FkLYcLT4",
+   "streamer": "summit1g",
+   "title": "summit1g's Crazy Missed Shot Leaves Him Stunned 😲 #shorts",
+   "hook": "WAIT FOR HIS REACTION",
+   "source": "https://www.twitch.tv/summit1g/clip/DependableHelplessMetalStrawBeary-35pTsFE67gy03c4M",
+   "publish_at": "2026-12-06T06:30:00+05:30",
+   "made": 1796459862,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "35-50s",
    "slot": "06:30"
   }
  ]
