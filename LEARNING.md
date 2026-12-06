@@ -1,8 +1,8 @@
 # 📈 clip-studio learning report
-_Updated 06 Dec 2026 13:53 IST — rewritten after every run._
+_Updated 06 Dec 2026 18:10 IST — rewritten after every run._
 
 - **Shorts uploaded:** 26  ·  measured (≥24 h old): 20
-- **Total views:** 180  ·  this month: 161 (goal 10,000)
+- **Total views:** 183  ·  this month: 164 (goal 10,000)
 - **Mode:** learning — favours what's working, still tries something new every day.
 
 ### Top Shorts
@@ -21,7 +21,7 @@ _Updated 06 Dec 2026 13:53 IST — rewritten after every run._
 |---|---|---|---|---|
 | CaseOh | 4 | 2 | 48 | 95 |
 | summit1g | 5 | 3 | 6 | 8 |
-| Asmongold | 3 | 3 | 4 | 28 |
+| Asmongold | 3 | 3 | 5 | 28 |
 | xQc | 4 | 3 | 2 | 8 |
 | Buddha | 2 | 2 | 1 | 2 |
 | shroud | 1 | 1 | 1 | 1 |
@@ -36,7 +36,7 @@ _Updated 06 Dec 2026 13:53 IST — rewritten after every run._
 |---|---|---|---|---|
 | WAIT FOR IT… | 9 | 7 | 2 | 28 |
 | viewer clip title | 8 | 5 | 2 | 95 |
-| <name> reaction line | 4 | 4 | 0 | 4 |
+| <name> reaction line | 4 | 4 | 0 | 5 |
 | streamer's own line | 4 | 3 | 0 | 2 |
 
 ### By Flash-forward opener
@@ -52,14 +52,14 @@ _Updated 06 Dec 2026 13:53 IST — rewritten after every run._
 |---|---|---|---|---|
 | 50s+ | 4 | 2 | 17 | 28 |
 | 35-50s | 5 | 3 | 8 | 95 |
-| <20s | 5 | 3 | 2 | 4 |
+| <20s | 5 | 3 | 2 | 5 |
 | 20-35s | 11 | 11 | 0 | 2 |
 
 ### By Publish time (IST)
 
 | Publish time (IST) | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| 22:30 | 8 | 6 | 3 | 8 |
+| 22:30 | 8 | 6 | 4 | 8 |
 | 06:30 | 8 | 6 | 1 | 28 |
 | 01:30 | 9 | 7 | 0 | 95 |
 
