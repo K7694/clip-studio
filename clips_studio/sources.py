@@ -156,12 +156,16 @@ TWITCH_WEB_CLIENT_ID = "kimne78kx3ncx6brgo4mv6wki5h1ko"     # public web client 
 
 def _gql(query: str) -> dict:
     import json
+    import urllib.error
     import urllib.request
     req = urllib.request.Request(TWITCH_GQL, json.dumps({"query": query}).encode(),
                                  {"Client-ID": TWITCH_WEB_CLIENT_ID, "Content-Type": "application/json",
                                   "User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        out = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            out = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read()[:300]!r}") from None
     if out.get("errors"):
         raise RuntimeError(str(out["errors"])[:200])
     return out["data"]
@@ -190,19 +194,38 @@ def streamer_game_clips(logins: list[str], game: str, period: str, first: int = 
     """Clips of specific streamers (one aliased GQL request), filtered to one game."""
     node = ("id slug title viewCount durationSeconds createdAt url language "
             "broadcaster { login displayName } game { name }")
-    parts = [f'u{i}: user(login: "{lg}") {{ clips(first: {first}, criteria: {{ period: {period}, sort: VIEWS_DESC }}) '
-             f'{{ edges {{ node {{ {node} }} }} }} }}' for i, lg in enumerate(logins)]
-    data = _gql("query { " + " ".join(parts) + " }")
     out = []
-    for i in range(len(logins)):
-        u = data.get(f"u{i}")
-        if not u or not u.get("clips"):
-            continue
-        for e in u["clips"]["edges"]:
-            n = e.get("node") or {}
-            if ((n.get("game") or {}).get("name") or "").lower() == game.lower():
-                out.append(n)
+    for k in range(0, len(logins), 5):                       # small batches: Twitch rejects big queries
+        batch = logins[k:k + 5]
+        parts = [f'u{i}: user(login: "{lg}") {{ clips(first: {first}, criteria: {{ period: {period}, sort: VIEWS_DESC }}) '
+                 f'{{ edges {{ node {{ {node} }} }} }} }}' for i, lg in enumerate(batch)]
+        data = _gql("query { " + " ".join(parts) + " }")
+        for i in range(len(batch)):
+            u = data.get(f"u{i}")
+            if not u or not u.get("clips"):
+                continue
+            for e in u["clips"]["edges"]:
+                n = e.get("node") or {}
+                if ((n.get("game") or {}).get("name") or "").lower() == game.lower():
+                    out.append(n)
     return out
+
+
+def probe_twitch(game: str) -> None:
+    """Diagnostics for the GQL shapes we rely on (run with --probe)."""
+    node = "slug title viewCount game { name } broadcaster { login }"
+    tries = {
+        "category": f'query {{ game(name: "{game}") {{ clips(first: 3, criteria: {{ period: LAST_WEEK, sort: VIEWS_DESC }}) {{ edges {{ node {{ {node} }} }} }} }} }}',
+        "user+criteria": f'query {{ user(login: "xqc") {{ clips(first: 3, criteria: {{ period: LAST_WEEK, sort: VIEWS_DESC }}) {{ edges {{ node {{ {node} }} }} }} }} }}',
+        "user+criteria+filter": f'query {{ user(login: "xqc") {{ clips(first: 3, criteria: {{ period: LAST_WEEK, sort: VIEWS_DESC, filter: ALL_TIME }}) {{ edges {{ node {{ {node} }} }} }} }} }}',
+        "user+filter-arg": f'query {{ user(login: "xqc") {{ clips(first: 3, filter: LAST_WEEK) {{ edges {{ node {{ {node} }} }} }} }} }}',
+        "user-plain": f'query {{ user(login: "xqc") {{ clips(first: 3) {{ edges {{ node {{ {node} }} }} }} }} }}',
+    }
+    for name, q in tries.items():
+        try:
+            print(f"PROBE {name}: OK {str(_gql(q))[:400]}")
+        except Exception as e:  # noqa: BLE001
+            print(f"PROBE {name}: FAIL {str(e)[:400]}")
 
 
 def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[Moment]:
@@ -217,9 +240,11 @@ def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[M
             clips = streamer_game_clips(config.GTA_STREAMERS, game, period)
             print(f"   {period}: {len(clips)} {game} clips from the curated streamers")
         except Exception as e:  # noqa: BLE001
-            print(f"   ✗ curated streamers {period}: {str(e)[:150]} — using the category with filters")
+            print(f"   ✗ curated streamers {period}: {str(e)[:200]} — using category clips from curated streamers only")
             try:
-                clips = game_clips(game, period)
+                allowed = set(config.GTA_STREAMERS)
+                clips = [c for c in game_clips(game, period, first=100)
+                         if ((c.get("broadcaster") or {}).get("login") or "").lower() in allowed]
             except Exception as e2:  # noqa: BLE001
                 print(f"   ✗ {game} {period}: {e2}")
                 continue
@@ -235,8 +260,8 @@ def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[M
             followers = ((b.get("followers") or {}).get("totalCount")) or 0
             if b["login"].lower() in config.BLOCKED_STREAMERS:
                 continue
-            if followers < config.MIN_FOLLOWERS and b["login"].lower() not in config.TRUSTED_STREAMERS:
-                continue                       # established streamers only: real gameplay moments, safer content
+            if b["login"].lower() not in config.TRUSTED_STREAMERS:
+                continue                       # curated GTA streamers only: real gameplay, brand-safe
             seen.add(cid)
             streamer = {"name": b.get("displayName") or b["login"], "kind": "twitch", "login": b["login"],
                         "region": "intl", "game": game}

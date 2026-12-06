@@ -217,6 +217,7 @@ def main() -> int:
     ap.add_argument("--only", action="append", default=[])
     ap.add_argument("--local", help="render a local video file (testing)")
     ap.add_argument("--check", action="store_true", help="only test the YouTube login, stats and analytics")
+    ap.add_argument("--probe", action="store_true", help="diagnose Twitch clip queries")
     args = ap.parse_args()
     dry = args.dry_run or config.DRY_RUN
 
@@ -231,6 +232,9 @@ def main() -> int:
         print(json.dumps(md, indent=1, ensure_ascii=False))
         return 0
 
+    if args.probe:
+        sources.probe_twitch(config.GAMES[0])
+        return 0
     data = state.load()
     if args.check:
         from . import upload

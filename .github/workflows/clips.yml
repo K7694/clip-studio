@@ -113,6 +113,7 @@ jobs:
         run: |
           args=()
           [ "${{ inputs.check_only }}" = "true" ] && args+=(--check)
+          [ "$ONLY_INPUT" = "probe" ] && args=(--probe) && ONLY_INPUT=""
           [ -n "$COUNT" ] && args+=(--count "$COUNT")
           IFS=',' read -ra ONLY <<< "$ONLY_INPUT"
           for s in "${ONLY[@]}"; do s="$(echo "$s" | xargs)"; [ -n "$s" ] && args+=(--only "$s"); done
