@@ -18,6 +18,12 @@ Separate from `you-shorts` — different repo, different channel, different Goog
 **3 Shorts a day**, published at 22:30 / 01:30 / 06:30 IST (US peak hours). A second run 3 h after the
 daily one fills in if the first failed; nothing is ever posted twice.
 
+## Niche: GTA 6
+`SOURCE_MODE = "game"` (config.py): every day the freshest, most-viewed English clips of the
+**Grand Theft Auto VI** Twitch category — from any streamer, one clip per streamer per day, last 24 h first
+(re-upload races are won by being early). Titles lead with "GTA 6:", hashtags #GTA6 #GTAVI #shorts first,
+keyword-rich description and tags.
+
 ## What makes each Short
 * **Best candidate wins:** the top 3 viewer clips per streamer are scored on reaction energy, views and length.
 * **Flash-forward opener:** the loudest reaction plays for 1.6 s first, a white flash, then the clip from the start.

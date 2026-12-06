@@ -147,3 +147,75 @@ def probe(path: Path) -> dict:
         capture_output=True, text=True, check=True).stdout
     d = dict(line.split("=", 1) for line in out.strip().splitlines() if "=" in line)
     return {"w": int(d["width"]), "h": int(d["height"]), "dur": float(d["duration"])}
+
+
+# ── Game category mode: the whole Twitch category, not a fixed streamer list ─
+TWITCH_GQL = "https://gql.twitch.tv/gql"
+TWITCH_WEB_CLIENT_ID = "kimne78kx3ncx6brgo4mv6wki5h1ko"     # public web client id (same one yt-dlp uses)
+
+
+def _gql(query: str) -> dict:
+    import json
+    import urllib.request
+    req = urllib.request.Request(TWITCH_GQL, json.dumps({"query": query}).encode(),
+                                 {"Client-ID": TWITCH_WEB_CLIENT_ID, "Content-Type": "application/json",
+                                  "User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        out = json.load(r)
+    if out.get("errors"):
+        raise RuntimeError(str(out["errors"])[:200])
+    return out["data"]
+
+
+def game_clips(game: str, period: str, first: int = 60, english: bool = True) -> list[dict]:
+    """Top clips of a Twitch category. period: LAST_DAY | LAST_WEEK | LAST_MONTH."""
+    node = ("id slug title viewCount durationSeconds createdAt url language "
+            "broadcaster { login displayName } game { name }")
+    lang = ", languages: [EN]" if english else ""
+    q = (f'query {{ game(name: "{game}") {{ clips(first: {first}, criteria: '
+         f'{{ period: {period}, sort: VIEWS_DESC{lang} }}) {{ edges {{ node {{ {node} }} }} }} }} }}')
+    try:
+        data = _gql(q)
+    except RuntimeError:
+        if not english:
+            raise
+        return game_clips(game, period, first, english=False)     # older schema without language filter
+    g = data.get("game")
+    if not g:
+        raise RuntimeError(f"Twitch category not found: {game!r}")
+    return [e["node"] for e in g["clips"]["edges"] if e.get("node")]
+
+
+def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[Moment]:
+    """Fresh, popular clips from the whole category — one candidate list for the day.
+
+    Fresh first (last 24 h, then last 7 days): the same viral clip gets re-uploaded by
+    many channels within a day or two, and YouTube favours the first good copy.
+    """
+    seen, out = set(), []
+    for period, min_views in (("LAST_DAY", 150), ("LAST_WEEK", 400)):
+        try:
+            clips = game_clips(game, period)
+        except Exception as e:  # noqa: BLE001
+            print(f"   ✗ {game} {period}: {e}")
+            continue
+        for c in clips:
+            cid = f"twitch:{c['slug']}"
+            b = (c.get("broadcaster") or {})
+            if not b.get("login") or cid in used or cid in seen:
+                continue
+            if c.get("language") and c["language"].lower() not in ("en", "english"):
+                continue
+            if (c.get("viewCount") or 0) < min_views or (c.get("durationSeconds") or 0) < config.TWITCH_MIN_SEC:
+                continue
+            seen.add(cid)
+            streamer = {"name": b.get("displayName") or b["login"], "kind": "twitch", "login": b["login"],
+                        "region": "intl", "game": game}
+            url = c.get("url") or f"https://clips.twitch.tv/{c['slug']}"
+            m = Moment(streamer, cid, url, url, c.get("title") or "", whole=True,
+                       meta={"views": c.get("viewCount"), "period": period, "game": game})
+            m.meta["recent_broadcaster"] = b["login"] in recent_broadcasters
+            out.append(m)
+    # fresh day-clips first, then the week; streamers we posted recently go to the back
+    out.sort(key=lambda m: (m.meta["recent_broadcaster"], m.meta["period"] != "LAST_DAY", -(m.meta["views"] or 0)))
+    return out

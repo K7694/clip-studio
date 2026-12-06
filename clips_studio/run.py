@@ -124,7 +124,42 @@ def rank_twitch(moments: list, workdir: Path, k: int = 3) -> list:
     return [m for _, m in sorted(scored, key=lambda x: -x[0])] + moments[k:]
 
 
+def collect_game(data: dict, count: int, workdir: Path, outdir: Path) -> list[tuple]:
+    """Niche mode: best fresh clips of the configured game(s), one per streamer per day."""
+    rng = random.Random()
+    cutoff = time.time() - 3 * 86400
+    recent = {u.get("login") or (u.get("streamer") or "").lower() for u in data["uploads"] if u.get("made", 0) >= cutoff}
+    cands = []
+    for game in config.GAMES:
+        print(f"\n▶ Twitch category: {game}")
+        cands += sources.game_moments(game, data["used_ids"], recent)
+    print(f"   {len(cands)} fresh candidate clips")
+    made, used_logins, attempts = [], set(), 0
+    while len(made) < count and cands and attempts < 15:
+        window = [m for m in cands if m.streamer["login"] not in used_logins][:3]
+        if not window:
+            break
+        print(f"\n▶ slot {len(made) + 1}: comparing {', '.join(m.streamer['name'] for m in window)}")
+        ranked = rank_twitch(window, workdir, k=3)
+        choices = {"hook_style": learn.pick_hook_style(data, rng), "teaser": learn.pick_teaser(data, rng)}
+        print(f"   choices: hook={choices['hook_style']} teaser={choices['teaser']}")
+        for m in ranked:
+            attempts += 1
+            cands.remove(m)
+            try:
+                md = make_clip(m, workdir, outdir, len(made) + 1, choices)
+                print(f"   ✓ {m.streamer['name']}: {md['title']}")
+                made.append((m, md))
+                used_logins.add(m.streamer["login"])
+                break
+            except Exception as e:  # noqa: BLE001
+                print(f"   ✗ {m.streamer['name']}: {e}")
+    return made
+
+
 def collect(data: dict, count: int, only: list[str], workdir: Path, outdir: Path) -> list[tuple]:
+    if config.SOURCE_MODE == "game" and not only:
+        return collect_game(data, count, workdir, outdir)
     pool = config.STREAMERS
     if only:
         pool = [s for s in pool if s["name"].lower() in {o.lower() for o in only}]
@@ -256,7 +291,8 @@ def main() -> int:
             if "video_id" in m.meta:
                 data["used_windows"].setdefault(m.meta["video_id"], []).append([m.start, m.end])
             data["uploads"].append({
-                "youtube": vid, "streamer": md["streamer"], "title": md["title"], "hook": md.get("hook"),
+                "youtube": vid, "streamer": md["streamer"], "login": m.streamer.get("login"),
+                "game": m.meta.get("game"), "title": md["title"], "hook": md.get("hook"),
                 "source": m.credit_url, "publish_at": when.isoformat(), "made": int(now),
                 # features the learning module compares
                 "hook_style": md.get("hook_style"), "packaging": md.get("packaging"),

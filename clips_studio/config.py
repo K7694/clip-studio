@@ -29,6 +29,14 @@ STREAMERS = [
 ]
 
 POSTS_PER_DAY = int(os.getenv("POSTS_PER_DAY", "3"))
+
+# ── Niche: GTA 6 only ───────────────────────────────────────────────────
+# "game" mode pulls the freshest, most-viewed English clips of these Twitch
+# categories from ANY streamer (one clip per streamer per day). The STREAMERS
+# list above is only used in "streamers" mode.
+SOURCE_MODE = os.getenv("SOURCE_MODE", "game")       # "game" | "streamers"
+GAMES = ["Grand Theft Auto VI"]
+GAME_TAG = "GTA 6"                                   # keyword every title starts with
 # Warm-up for a brand-new channel: (days since first upload, posts/day).
 # Ramps 2 -> 3 -> 4 -> POSTS_PER_DAY so the channel never looks like a spam burst.
 WARMUP = []                       # owner chose a flat 3/day from the start

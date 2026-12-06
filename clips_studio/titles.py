@@ -108,16 +108,20 @@ def _gemini(prompt: str) -> dict | None:
     return None
 
 
-def _ai(streamer: str, source_title: str, transcript: str, style: str) -> dict | None:
+def _ai(streamer: str, source_title: str, transcript: str, style: str, game: str | None) -> dict | None:
     """Groq first (fast, reliable for this account), Gemini as backup, templates if both fail."""
-    if not transcript.strip():
+    if not transcript.strip() and not source_title.strip():
         return None
+    seo = (f"SEO: the title MUST start with \"{game}\" and include the streamer name; use words people "
+           f"actually search for {game} (police chase, heist, crash, glitch, funny moment, rage, wanted level, "
+           "Vice City, Lucia, Jason…) only if they match the clip. " if game else "")
     prompt = (
         f"You write YouTube Shorts packaging for gaming stream clips. Streamer: {streamer}. "
-        f"Clip/stream title: {source_title!r}. What is said in the clip: {transcript[:1500]!r}.\n"
-        f"{STYLE_BRIEF.get(style, '')}\n"
+        f"Game: {game or 'unknown'}. Clip title on Twitch: {source_title!r}. "
+        f"What is said in the clip: {transcript[:1500]!r}.\n"
+        f"{STYLE_BRIEF.get(style, '')}\n{seo}\n"
         'Return JSON only: {"hook": "on-screen hook, max 6 words, no emoji", '
-        '"title": "YouTube title, max 70 chars, at most 1 emoji, no hashtags, includes the streamer name"}. '
+        '"title": "YouTube title, max 60 chars, at most 1 emoji, no hashtags"}. '
         "Be accurate to the clip — never invent events. Curiosity beats description. "
         "No swear words or slurs in the hook or title (advertiser-friendly), even if the streamer swears."
     )
@@ -150,38 +154,71 @@ def _template(streamer: dict, source_title: str, kind: str, style: str, quote: s
     return hook, title, style
 
 
+def _tagify(text: str) -> str:
+    return "#" + re.sub(r"[^0-9A-Za-z]", "", text)
+
+
 def make(streamer: dict, source_title: str, kind: str, transcript: str, credit_url: str,
          style: str = "reaction", quote: str | None = None) -> dict:
     name = streamer["name"]
-    game = detect_game(source_title + " " + transcript[:300])
-    ai = _ai(name, source_title, transcript, style)
+    if streamer.get("game"):
+        from . import config
+        game = config.GAME_TAG
+    else:
+        game = detect_game(source_title + " " + transcript[:300])
+    ai = _ai(name, source_title, transcript, style, game)
     if ai:
         hook, title, packaging = ai["hook"], ai["title"], "ai"
     else:
         hook, title, style = _template(streamer, source_title, kind, style, quote)
         packaging = "template"
     hook = words.mask(hook)
-    title = words.clean_title(title)[:90].rstrip()
-    if "#shorts" not in title.lower() and len(title) <= 90:
-        title += " #shorts"
+    title = words.clean_title(title).replace("#shorts", "").strip()
+    # SEO: the game keyword leads every title ("GTA 6: …"), hashtags fill the remaining space
+    if game and not title.lower().startswith(game.lower()):
+        rest = re.sub(r"^(GTA ?(6|VI)\s*[:\-|]?\s*)", "", title, flags=re.I)
+        if packaging == "template":                 # "xQc: xqc crashes…" -> "xQc – Crashes…"
+            rest = re.sub(rf"^{re.escape(name)}\s*[:\-–]?\s*", "", rest, flags=re.I)
+            rest = re.sub(r"^(GTA ?(6|VI)\s*[:\-|–]?\s*)", "", rest, flags=re.I)
+            rest = re.sub(rf"^{re.escape(name)}\s*", "", rest, flags=re.I)
+            rest = f"{name} – {rest[:1].upper()}{rest[1:]}" if rest else name
+        title = f"{game}: {rest}"
+    title = title[:72].rstrip(" -|:")
+    for tag in ([_tagify(game)] if game else []) + ["#shorts"]:
+        if len(title) + len(tag) + 1 <= 100:
+            title += " " + tag
 
     channel = (f"https://www.twitch.tv/{streamer['login']}" if streamer["kind"] == "twitch"
                else streamer["url"].rsplit("/", 1)[0])
-    tags = [name, f"{name} clips", f"{name} funny moments", "shorts", "gaming", "stream highlights",
-            "funny moments", "twitch clips"]
-    if game:
-        tags += [game, f"{game} funny moments"]
-    hashtags = " ".join(["#shorts", "#" + re.sub(r"\W", "", name), "#gaming", "#twitchclips"]
-                        + (["#" + re.sub(r"\W", "", game)] if game else []))
+    if game == "GTA 6":
+        tags = ["GTA 6", "GTA VI", "GTA 6 gameplay", "GTA 6 funny moments", "GTA 6 clips", "GTA 6 shorts",
+                "Grand Theft Auto 6", "Grand Theft Auto VI", f"{name} GTA 6", f"{name} GTA 6 funny moments",
+                name, f"{name} clips", "GTA 6 highlights", "GTA 6 streamer", "twitch clips", "gaming"]
+        # first 3 hashtags show above the title on YouTube — the strongest go first
+        hashtags = ["#GTA6", "#GTAVI", "#shorts", _tagify(name), "#GTA6Gameplay", "#GTA6FunnyMoments", "#gaming"]
+        keywords = (f"{name} GTA 6 funny moment. GTA 6 gameplay highlights, GTA VI clips and the best "
+                    f"Grand Theft Auto 6 moments from streamers every day.")
+    else:
+        tags = [name, f"{name} clips", f"{name} funny moments", "shorts", "gaming", "stream highlights",
+                "funny moments", "twitch clips"] + ([game, f"{game} funny moments"] if game else [])
+        hashtags = ["#shorts", _tagify(name), "#gaming", "#twitchclips"] + ([_tagify(game)] if game else [])
+        keywords = f"{name} funny moment — stream highlights every day."
+    tags_out, total = [], 0
+    for t in tags:                                   # YouTube: 500 characters of tags max
+        if total + len(t) + 2 > 480:
+            break
+        tags_out.append(t)
+        total += len(t) + 2
     desc = (
-        f"{hook if packaging == 'ai' else title.replace(' #shorts', '')}\n\n"
+        f"{hook if packaging == 'ai' else title.split(' #')[0]}\n"
+        f"{keywords}\n\n"
         f"🎮 Clip from {name}'s stream.\n"
         f"▶ Original: {credit_url}\n"
         f"👉 Follow {name}: {channel}\n\n"
         f"💬 Who should we clip next? Tell us in the comments!\n"
-        f"🔔 Subscribe for daily stream highlights.\n\n"
+        f"🔔 Subscribe for daily {game + ' ' if game else ''}clips.\n\n"
         f"All credit goes to {name}. Clipped, edited and captioned for highlights.\n\n"
-        f"{hashtags}"
+        f"{' '.join(hashtags)}"
     )
-    return {"title": title, "description": desc, "tags": tags[:15], "hook": hook,
+    return {"title": title, "description": desc, "tags": tags_out, "hook": hook,
             "hook_style": style, "packaging": packaging}

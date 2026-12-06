@@ -112,7 +112,8 @@ def upload(video: Path, meta: dict, publish_at: datetime, thumb: Path | None = N
     yt = _client()
     body = {
         "snippet": {"title": meta["title"], "description": meta["description"],
-                    "tags": meta["tags"], "categoryId": config.YOUTUBE_CATEGORY},
+                    "tags": meta["tags"], "categoryId": config.YOUTUBE_CATEGORY,
+                    "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": {"privacyStatus": "private",
                    "publishAt": publish_at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                    "selfDeclaredMadeForKids": False},
