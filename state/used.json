@@ -22,18 +22,21 @@
   "twitch:1564284082": 1796348203.3005197,
   "twitch:1682617473": 1796459856.123447,
   "twitch:2473411755": 1796459858.5058877,
-  "twitch:2171250070": 1796459862.4191203
+  "twitch:2171250070": 1796459862.4191203,
+  "twitch:3495519335": 1796545380.8047018,
+  "twitch:1502360442": 1796545383.0420659,
+  "twitch:544089025": 1796545385.1827805
  },
  "used_windows": {},
  "last_posted": {
-  "summit1g": 1796459862.4191203,
+  "summit1g": 1796545383.0420659,
   "xQc": 1796459856.123447,
   "Kai Cenat": 1796348201.3193598,
   "Buddha": 1796348203.3005197,
-  "CaseOh": 1796459858.5058877,
+  "CaseOh": 1796545385.1827805,
   "Jynxzi": 1795939477.5368452,
   "shroud": 1796029936.1541967,
-  "Tarik": 1796029939.125592,
+  "Tarik": 1796545380.8047018,
   "Asmongold": 1796348198.0672655,
   "Stable Ronaldo": 1796143895.622261
  },
@@ -46,12 +49,12 @@
    "publish_at": "2026-11-28T20:30:00+05:30",
    "made": 1795873393,
    "stats": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 165.7,
-    "at": 1796474409
+    "age_h": 185.3,
+    "at": 1796545083
    },
    "views_48h": 8,
    "retention": {
@@ -78,8 +81,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 163.7,
-    "at": 1796474409
+    "age_h": 183.3,
+    "at": 1796545083
    },
    "views_48h": 2,
    "retention": {
@@ -106,8 +109,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 160.7,
-    "at": 1796474409
+    "age_h": 180.3,
+    "at": 1796545083
    },
    "views_48h": 2,
    "retention": {
@@ -134,8 +137,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 139.7,
-    "at": 1796474409
+    "age_h": 159.3,
+    "at": 1796545083
    },
    "views_48h": 0
   },
@@ -158,8 +161,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 136.7,
-    "at": 1796474409
+    "age_h": 156.3,
+    "at": 1796545083
    },
    "views_48h": 0
   },
@@ -182,8 +185,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 131.7,
-    "at": 1796474409
+    "age_h": 151.3,
+    "at": 1796545083
    },
    "views_48h": 0,
    "retention": {
@@ -210,8 +213,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 115.7,
-    "at": 1796474409
+    "age_h": 135.3,
+    "at": 1796545083
    },
    "views_48h": 1,
    "retention": {
@@ -238,8 +241,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 112.7,
-    "at": 1796474409
+    "age_h": 132.3,
+    "at": 1796545083
    },
    "views_48h": 0
   },
@@ -262,11 +265,11 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 107.7,
-    "at": 1796474409
+    "age_h": 127.3,
+    "at": 1796545083
    },
    "retention": {
-    "avg_pct": 49.03,
+    "avg_pct": 49.84,
     "avg_sec": 27.0
    },
    "views_48h": 28
@@ -290,8 +293,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 88.7,
-    "at": 1796474409
+    "age_h": 108.3,
+    "at": 1796545083
    },
    "views_48h": 0
   },
@@ -314,8 +317,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 83.7,
-    "at": 1796474409
+    "age_h": 103.3,
+    "at": 1796545083
    },
    "views_48h": 0
   },
@@ -338,13 +341,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 67.7,
-    "at": 1796474409
+    "age_h": 87.3,
+    "at": 1796545083
    },
    "views_48h": 8,
    "retention": {
-    "avg_pct": 0.0,
-    "avg_sec": 0.0
+    "avg_pct": 26.58,
+    "avg_sec": 9.0
    }
   },
   {
@@ -366,13 +369,13 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 64.7,
-    "at": 1796474409
+    "age_h": 84.3,
+    "at": 1796545083
    },
    "views_48h": 95,
    "retention": {
-    "avg_pct": 26.890000000000004,
-    "avg_sec": 9.0
+    "avg_pct": 46.27,
+    "avg_sec": 17.0
    }
   },
   {
@@ -394,8 +397,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 59.7,
-    "at": 1796474409
+    "age_h": 79.3,
+    "at": 1796545083
    },
    "views_48h": 0,
    "retention": {
@@ -422,8 +425,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 43.7,
-    "at": 1796474409
+    "age_h": 63.3,
+    "at": 1796545083
+   },
+   "views_48h": 6,
+   "retention": {
+    "avg_pct": 100.75,
+    "avg_sec": 56.0
    }
   },
   {
@@ -445,8 +453,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 40.7,
-    "at": 1796474409
+    "age_h": 60.3,
+    "at": 1796545083
+   },
+   "views_48h": 0,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -464,12 +477,17 @@
    "length": "20-35s",
    "slot": "06:30",
    "stats": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 35.7,
-    "at": 1796474409
+    "age_h": 55.3,
+    "at": 1796545083
+   },
+   "views_48h": 2,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -487,12 +505,12 @@
    "length": "<20s",
    "slot": "22:30",
    "stats": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 19.7,
-    "at": 1796474409
+    "age_h": 39.3,
+    "at": 1796545083
    }
   },
   {
@@ -514,8 +532,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 16.7,
-    "at": 1796474409
+    "age_h": 36.3,
+    "at": 1796545083
    }
   },
   {
@@ -533,12 +551,12 @@
    "length": "<20s",
    "slot": "06:30",
    "stats": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 11.7,
-    "at": 1796474409
+    "age_h": 31.3,
+    "at": 1796545083
    }
   },
   {
@@ -554,7 +572,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "50s+",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 15.3,
+    "at": 1796545083
+   }
   },
   {
    "youtube": "hSPIUNf5rNE",
@@ -569,7 +595,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "<20s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 8,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 12.3,
+    "at": 1796545083
+   }
   },
   {
    "youtube": "G09FkLYcLT4",
@@ -584,6 +618,59 @@
    "teaser": false,
    "layout": "facecam",
    "length": "35-50s",
+   "slot": "06:30",
+   "stats": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 7.3,
+    "at": 1796545083
+   }
+  },
+  {
+   "youtube": "0Ynq64Aj4Y4",
+   "streamer": "Tarik",
+   "title": "Tarik's Crazy Tweaking Out Moment 🤯 #shorts",
+   "hook": "WAIT FOR HIS REACTION",
+   "source": "https://www.twitch.tv/tarik/clip/ZealousAmazonianJamFUNgineer-OpjsFiWyqIcKuSne",
+   "publish_at": "2026-12-06T22:30:00+05:30",
+   "made": 1796545380,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "<20s",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "6yw9QRmMpws",
+   "streamer": "summit1g",
+   "title": "summit1g Opens Zaryu’s Locked Box – What’s Inside? #shorts",
+   "hook": "Mystery Box from Zaryu Revealed",
+   "source": "https://www.twitch.tv/summit1g/clip/SoftPerfectAirGuitarGOWSkull-t1DjORMGN8Xl8NiU",
+   "publish_at": "2026-12-07T01:30:00+05:30",
+   "made": 1796545383,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "35-50s",
+   "slot": "01:30"
+  },
+  {
+   "youtube": "zta7KX4bi8k",
+   "streamer": "CaseOh",
+   "title": "CaseOh's Insane Car Chase Clip 🚗 #shorts",
+   "hook": "Crazy Car Chase Gone Wild",
+   "source": "https://www.twitch.tv/caseoh_/clip/BoldPluckyEggplantPeanutButterJellyTime-LRxcUQMpAVZ8a638",
+   "publish_at": "2026-12-07T06:30:00+05:30",
+   "made": 1796545385,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "50s+",
    "slot": "06:30"
   }
  ]
