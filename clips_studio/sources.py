@@ -190,7 +190,7 @@ def game_clips(game: str, period: str, first: int = 60, english: bool = True) ->
     return [e["node"] for e in g["clips"]["edges"] if e.get("node")]
 
 
-def streamer_game_clips(logins: list[str], game: str, period: str, first: int = 25) -> list[dict]:
+def streamer_game_clips(logins: list[str], game: str, period: str, first: int = 50) -> list[dict]:
     """Clips of specific streamers (one aliased GQL request), filtered to one game."""
     node = ("id slug title viewCount durationSeconds createdAt url language "
             "broadcaster { login displayName } game { name }")
@@ -235,7 +235,9 @@ def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[M
     many channels within a day or two, and YouTube favours the first good copy.
     """
     seen, out = set(), []
-    for period, min_views in (("LAST_DAY", 300), ("LAST_WEEK", 800)):
+    for period, min_views in (("LAST_DAY", 300), ("LAST_WEEK", 800), ("LAST_MONTH", 2000)):
+        if len(out) >= 20:
+            break
         try:
             clips = streamer_game_clips(config.GTA_STREAMERS, game, period)
             print(f"   {period}: {len(clips)} {game} clips from the curated streamers")
