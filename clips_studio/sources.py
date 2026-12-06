@@ -186,6 +186,25 @@ def game_clips(game: str, period: str, first: int = 60, english: bool = True) ->
     return [e["node"] for e in g["clips"]["edges"] if e.get("node")]
 
 
+def streamer_game_clips(logins: list[str], game: str, period: str, first: int = 25) -> list[dict]:
+    """Clips of specific streamers (one aliased GQL request), filtered to one game."""
+    node = ("id slug title viewCount durationSeconds createdAt url language "
+            "broadcaster { login displayName } game { name }")
+    parts = [f'u{i}: user(login: "{lg}") {{ clips(first: {first}, criteria: {{ period: {period}, sort: VIEWS_DESC }}) '
+             f'{{ edges {{ node {{ {node} }} }} }} }}' for i, lg in enumerate(logins)]
+    data = _gql("query { " + " ".join(parts) + " }")
+    out = []
+    for i in range(len(logins)):
+        u = data.get(f"u{i}")
+        if not u or not u.get("clips"):
+            continue
+        for e in u["clips"]["edges"]:
+            n = e.get("node") or {}
+            if ((n.get("game") or {}).get("name") or "").lower() == game.lower():
+                out.append(n)
+    return out
+
+
 def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[Moment]:
     """Fresh, popular clips from the whole category — one candidate list for the day.
 
@@ -195,10 +214,15 @@ def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[M
     seen, out = set(), []
     for period, min_views in (("LAST_DAY", 300), ("LAST_WEEK", 800)):
         try:
-            clips = game_clips(game, period)
+            clips = streamer_game_clips(config.GTA_STREAMERS, game, period)
+            print(f"   {period}: {len(clips)} {game} clips from the curated streamers")
         except Exception as e:  # noqa: BLE001
-            print(f"   ✗ {game} {period}: {e}")
-            continue
+            print(f"   ✗ curated streamers {period}: {str(e)[:150]} — using the category with filters")
+            try:
+                clips = game_clips(game, period)
+            except Exception as e2:  # noqa: BLE001
+                print(f"   ✗ {game} {period}: {e2}")
+                continue
         for c in clips:
             cid = f"twitch:{c['slug']}"
             b = (c.get("broadcaster") or {})

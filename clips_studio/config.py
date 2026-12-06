@@ -40,7 +40,15 @@ GAME_TAG = "GTA 6"                                   # keyword every title start
 # Quality/safety for game mode: only established channels (real gameplay moments; the
 # long tail of a big category is full of suggestive "bait" streams).
 MIN_FOLLOWERS = 200_000
-TRUSTED_STREAMERS = {s["login"] for s in STREAMERS if s.get("login")}   # always allowed
+# Curated GTA streamers (big names + GTA RP regulars). Game mode takes ONLY their
+# Grand Theft Auto VI clips: real gameplay, brand-safe, and names people search with "GTA 6".
+GTA_STREAMERS = [
+    "xqc", "kaicenat", "summit1g", "buddha", "caseoh_", "jynxzi", "shroud", "zackrawrr", "tarik",
+    "stableronaldo", "lirik", "sodapoppin", "moonmoon", "timthetatman", "cohhcarnage", "nickmercs",
+    "ninja", "tfue", "loltyler1", "erobb221", "ludwig", "jasontheween", "lacy", "fanum", "agent00",
+    "cyr", "mizkif", "esfandtv", "ramee", "penta", "ssaab", "lord_kebun", "koil", "kyle", "anthonyz",
+]
+TRUSTED_STREAMERS = set(GTA_STREAMERS) | {s["login"] for s in STREAMERS if s.get("login")}
 BLOCKED_STREAMERS: set[str] = set()                                     # add logins to never clip
 # Warm-up for a brand-new channel: (days since first upload, posts/day).
 # Ramps 2 -> 3 -> 4 -> POSTS_PER_DAY so the channel never looks like a spam burst.
