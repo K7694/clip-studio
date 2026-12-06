@@ -55,11 +55,14 @@ def _frame_verdict(dets: list[dict]) -> str | None:
 
 
 BAD_TITLE = re.compile(r"(nsfw|18\+|\bnude|naked|nudity|boob|tits|thicc|lewd|onlyfans|\bsexy|\bsex\b|strip(per|club)|"
-                       r"porn|hentai|\bdick\b|\bcock\b|pussy|\bbutt\b|twerk|bikini|lingerie)", re.I)
+                       r"porn|hentai|\bdick\b|\bcock\b|pussy|\bbutt\b|twerk|bikini|lingerie|\bfeet\b|\bfoot\b|\btoes\b|"
+                       r"\bthighs?\b|cleavage|\bass\b|booty|\bhot tub\b|\bbra\b|panties|\bkiss(ing)?\b)", re.I)
 
 
 def title_check(title: str) -> str | None:
-    m = BAD_TITLE.search(title or "")
+    t = re.sub(r"(.)\1{2,}", r"\1\1", title or "")      # "feeeeett" -> "feett"
+    t2 = re.sub(r"(.)\1+", r"\1", t)                  # "feett" -> "fet"
+    m = BAD_TITLE.search(t) or BAD_TITLE.search(t2) or re.search(r"\bf+e+t+s?\b", t2, re.I)
     return f"unsafe title ('{m.group(0)}')" if m else None
 
 

@@ -37,6 +37,11 @@ POSTS_PER_DAY = int(os.getenv("POSTS_PER_DAY", "3"))
 SOURCE_MODE = os.getenv("SOURCE_MODE", "game")       # "game" | "streamers"
 GAMES = ["Grand Theft Auto VI"]
 GAME_TAG = "GTA 6"                                   # keyword every title starts with
+# Quality/safety for game mode: only established channels (real gameplay moments; the
+# long tail of a big category is full of suggestive "bait" streams).
+MIN_FOLLOWERS = 200_000
+TRUSTED_STREAMERS = {s["login"] for s in STREAMERS if s.get("login")}   # always allowed
+BLOCKED_STREAMERS: set[str] = set()                                     # add logins to never clip
 # Warm-up for a brand-new channel: (days since first upload, posts/day).
 # Ramps 2 -> 3 -> 4 -> POSTS_PER_DAY so the channel never looks like a spam burst.
 WARMUP = []                       # owner chose a flat 3/day from the start

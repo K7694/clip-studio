@@ -170,7 +170,7 @@ def _gql(query: str) -> dict:
 def game_clips(game: str, period: str, first: int = 60, english: bool = True) -> list[dict]:
     """Top clips of a Twitch category. period: LAST_DAY | LAST_WEEK | LAST_MONTH."""
     node = ("id slug title viewCount durationSeconds createdAt url language "
-            "broadcaster { login displayName } game { name }")
+            "broadcaster { login displayName followers { totalCount } } game { name }")
     lang = ", languages: [EN]" if english else ""
     q = (f'query {{ game(name: "{game}") {{ clips(first: {first}, criteria: '
          f'{{ period: {period}, sort: VIEWS_DESC{lang} }}) {{ edges {{ node {{ {node} }} }} }} }} }}')
@@ -193,7 +193,7 @@ def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[M
     many channels within a day or two, and YouTube favours the first good copy.
     """
     seen, out = set(), []
-    for period, min_views in (("LAST_DAY", 150), ("LAST_WEEK", 400)):
+    for period, min_views in (("LAST_DAY", 300), ("LAST_WEEK", 800)):
         try:
             clips = game_clips(game, period)
         except Exception as e:  # noqa: BLE001
@@ -208,12 +208,17 @@ def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[M
                 continue
             if (c.get("viewCount") or 0) < min_views or (c.get("durationSeconds") or 0) < config.TWITCH_MIN_SEC:
                 continue
+            followers = ((b.get("followers") or {}).get("totalCount")) or 0
+            if b["login"].lower() in config.BLOCKED_STREAMERS:
+                continue
+            if followers < config.MIN_FOLLOWERS and b["login"].lower() not in config.TRUSTED_STREAMERS:
+                continue                       # established streamers only: real gameplay moments, safer content
             seen.add(cid)
             streamer = {"name": b.get("displayName") or b["login"], "kind": "twitch", "login": b["login"],
                         "region": "intl", "game": game}
             url = c.get("url") or f"https://clips.twitch.tv/{c['slug']}"
             m = Moment(streamer, cid, url, url, c.get("title") or "", whole=True,
-                       meta={"views": c.get("viewCount"), "period": period, "game": game})
+                       meta={"views": c.get("viewCount"), "period": period, "game": game, "followers": followers})
             m.meta["recent_broadcaster"] = b["login"] in recent_broadcasters
             out.append(m)
     # fresh day-clips first, then the week; streamers we posted recently go to the back
