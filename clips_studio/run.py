@@ -132,7 +132,8 @@ def collect_game(data: dict, count: int, workdir: Path, outdir: Path) -> list[tu
     cands = []
     for game in config.GAMES:
         print(f"\n▶ Twitch category: {game}")
-        cands += sources.game_moments(game, data["used_ids"], recent)
+        used_slugs = {(u.get("source") or "").rstrip("/").rsplit("/", 1)[-1] for u in data["uploads"]}
+        cands += sources.game_moments(game, data["used_ids"], recent, used_slugs)
     print(f"   {len(cands)} fresh candidate clips")
     made, used_logins, attempts = [], set(), 0
     while len(made) < count and cands and attempts < 15:

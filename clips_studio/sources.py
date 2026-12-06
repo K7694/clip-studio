@@ -228,12 +228,13 @@ def probe_twitch(game: str) -> None:
             print(f"PROBE {name}: FAIL {str(e)[:400]}")
 
 
-def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[Moment]:
+def game_moments(game: str, used: dict, recent_broadcasters: set[str], used_slugs: set[str] | None = None) -> list[Moment]:
     """Fresh, popular clips from the whole category — one candidate list for the day.
 
     Fresh first (last 24 h, then last 7 days): the same viral clip gets re-uploaded by
     many channels within a day or two, and YouTube favours the first good copy.
     """
+    used_slugs = used_slugs or set()
     seen, out = set(), []
     for period, min_views in (("LAST_DAY", 300), ("LAST_WEEK", 800), ("LAST_MONTH", 2000)):
         if len(out) >= 20:
@@ -251,9 +252,10 @@ def game_moments(game: str, used: dict, recent_broadcasters: set[str]) -> list[M
                 print(f"   ✗ {game} {period}: {e2}")
                 continue
         for c in clips:
-            cid = f"twitch:{c['slug']}"
+            cid = f"twitch:{c['id']}"                     # numeric id: same key the older yt-dlp path stored
             b = (c.get("broadcaster") or {})
-            if not b.get("login") or cid in used or cid in seen:
+            if (not b.get("login") or cid in used or cid in seen
+                    or f"twitch:{c['slug']}" in used or c["slug"] in used_slugs):
                 continue
             if c.get("language") and c["language"].lower() not in ("en", "english"):
                 continue
