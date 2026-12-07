@@ -25,7 +25,10 @@
   "twitch:2171250070": 1796459862.4191203,
   "twitch:3495519335": 1796545380.8047018,
   "twitch:1502360442": 1796545383.0420659,
-  "twitch:544089025": 1796545385.1827805
+  "twitch:544089025": 1796545385.1827805,
+  "twitch:1156720818": 1796634654.1723285,
+  "twitch:4028491460": 1796634657.8723116,
+  "twitch:2603958579": 1796634661.0068672
  },
  "used_windows": {},
  "last_posted": {
@@ -38,7 +41,10 @@
   "shroud": 1796029936.1541967,
   "Tarik": 1796545380.8047018,
   "Asmongold": 1796348198.0672655,
-  "Stable Ronaldo": 1796143895.622261
+  "Stable Ronaldo": 1796143895.622261,
+  "stableronaldo": 1796634654.1723285,
+  "jasontheween": 1796634657.8723116,
+  "LIRIK": 1796634661.0068672
  },
  "uploads": [
   {
@@ -53,8 +59,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 189.7,
-    "at": 1796560813
+    "age_h": 210.0,
+    "at": 1796634171
    },
    "views_48h": 8,
    "retention": {
@@ -81,8 +87,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 187.7,
-    "at": 1796560813
+    "age_h": 208.0,
+    "at": 1796634171
    },
    "views_48h": 2,
    "retention": {
@@ -109,8 +115,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 184.7,
-    "at": 1796560813
+    "age_h": 205.0,
+    "at": 1796634171
    },
    "views_48h": 2,
    "retention": {
@@ -137,8 +143,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 163.7,
-    "at": 1796560813
+    "age_h": 184.0,
+    "at": 1796634171
    },
    "views_48h": 0
   },
@@ -161,8 +167,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 160.7,
-    "at": 1796560813
+    "age_h": 181.0,
+    "at": 1796634171
    },
    "views_48h": 0
   },
@@ -185,8 +191,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 155.7,
-    "at": 1796560813
+    "age_h": 176.0,
+    "at": 1796634171
    },
    "views_48h": 0,
    "retention": {
@@ -213,8 +219,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 139.7,
-    "at": 1796560813
+    "age_h": 160.0,
+    "at": 1796634171
    },
    "views_48h": 1,
    "retention": {
@@ -241,8 +247,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 136.7,
-    "at": 1796560813
+    "age_h": 157.0,
+    "at": 1796634171
    },
    "views_48h": 0
   },
@@ -261,12 +267,12 @@
    "length": "50s+",
    "slot": "06:30",
    "stats": {
-    "views": 32,
+    "views": 34,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 131.7,
-    "at": 1796560813
+    "age_h": 152.0,
+    "at": 1796634171
    },
    "retention": {
     "avg_pct": 49.84,
@@ -293,8 +299,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 112.7,
-    "at": 1796560813
+    "age_h": 133.0,
+    "at": 1796634171
    },
    "views_48h": 0
   },
@@ -317,8 +323,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 107.7,
-    "at": 1796560813
+    "age_h": 128.0,
+    "at": 1796634171
    },
    "views_48h": 0
   },
@@ -341,13 +347,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 91.7,
-    "at": 1796560813
+    "age_h": 112.0,
+    "at": 1796634171
    },
    "views_48h": 8,
    "retention": {
-    "avg_pct": 26.58,
-    "avg_sec": 9.0
+    "avg_pct": 38.59,
+    "avg_sec": 14.0
    }
   },
   {
@@ -369,12 +375,12 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 88.7,
-    "at": 1796560813
+    "age_h": 109.0,
+    "at": 1796634171
    },
    "views_48h": 95,
    "retention": {
-    "avg_pct": 46.27,
+    "avg_pct": 48.05,
     "avg_sec": 17.0
    }
   },
@@ -397,8 +403,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 83.7,
-    "at": 1796560813
+    "age_h": 104.0,
+    "at": 1796634171
    },
    "views_48h": 0,
    "retention": {
@@ -425,13 +431,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 67.7,
-    "at": 1796560813
+    "age_h": 88.0,
+    "at": 1796634171
    },
    "views_48h": 6,
    "retention": {
-    "avg_pct": 100.75,
-    "avg_sec": 56.0
+    "avg_pct": 61.62,
+    "avg_sec": 34.0
    }
   },
   {
@@ -453,8 +459,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 64.7,
-    "at": 1796560813
+    "age_h": 85.0,
+    "at": 1796634171
    },
    "views_48h": 0,
    "retention": {
@@ -481,8 +487,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 59.7,
-    "at": 1796560813
+    "age_h": 80.0,
+    "at": 1796634171
    },
    "views_48h": 2,
    "retention": {
@@ -505,12 +511,17 @@
    "length": "<20s",
    "slot": "22:30",
    "stats": {
-    "views": 5,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 43.7,
-    "at": 1796560813
+    "age_h": 64.0,
+    "at": 1796634171
+   },
+   "views_48h": 28,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -532,8 +543,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 40.7,
-    "at": 1796560813
+    "age_h": 61.0,
+    "at": 1796634171
+   },
+   "views_48h": 0,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -551,12 +567,17 @@
    "length": "<20s",
    "slot": "06:30",
    "stats": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 35.7,
-    "at": 1796560813
+    "age_h": 56.0,
+    "at": 1796634171
+   },
+   "views_48h": 3,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -574,12 +595,12 @@
    "length": "50s+",
    "slot": "22:30",
    "stats": {
-    "views": 3,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 19.7,
-    "at": 1796560813
+    "age_h": 40.0,
+    "at": 1796634171
    }
   },
   {
@@ -597,12 +618,12 @@
    "length": "<20s",
    "slot": "01:30",
    "stats": {
-    "views": 8,
-    "likes": 0,
+    "views": 27,
+    "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 16.7,
-    "at": 1796560813
+    "age_h": 37.0,
+    "at": 1796634171
    }
   },
   {
@@ -624,8 +645,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 11.7,
-    "at": 1796560813
+    "age_h": 32.0,
+    "at": 1796634171
    }
   },
   {
@@ -641,7 +662,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "<20s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 16.0,
+    "at": 1796634171
+   }
   },
   {
    "youtube": "6yw9QRmMpws",
@@ -656,7 +685,15 @@
    "teaser": true,
    "layout": "facecam",
    "length": "35-50s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 13.0,
+    "at": 1796634171
+   }
   },
   {
    "youtube": "zta7KX4bi8k",
@@ -670,6 +707,65 @@
    "packaging": "ai",
    "teaser": false,
    "layout": "facecam",
+   "length": "50s+",
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 8.0,
+    "at": 1796634171
+   }
+  },
+  {
+   "youtube": "TNmO6Ng20dA",
+   "streamer": "stableronaldo",
+   "login": "stableronaldo",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 Stableronaldo Insult Roast 😂 #GTA6 #shorts",
+   "hook": "Stableronaldo Gets Roasted Badly",
+   "source": "https://www.twitch.tv/stableronaldo/clip/PreciousSaltyPotTheThing-sId0bCRIzpt3S_dX",
+   "publish_at": "2026-12-07T22:30:00+05:30",
+   "made": 1796634654,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "<20s",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "Ze3FY5tGKdM",
+   "streamer": "jasontheween",
+   "login": "jasontheween",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 jasontheween refuses to look out window #GTA6 #shorts",
+   "hook": "He Won't Look Outside?",
+   "source": "https://www.twitch.tv/jasontheween/clip/PerfectCrypticChinchillaKappaClaus-nCPM8sJuQmLth2l4",
+   "publish_at": "2026-12-08T01:30:00+05:30",
+   "made": 1796634657,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "50s+",
+   "slot": "01:30"
+  },
+  {
+   "youtube": "k8eEH0917CM",
+   "streamer": "LIRIK",
+   "login": "lirik",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 LIRIK discovers crazy Easter egg 😂 #GTA6 #shorts",
+   "hook": "WAIT FOR HIS REACTION",
+   "source": "https://www.twitch.tv/lirik/clip/ReliablePowerfulOilBatChest-ydNija0st6UB0byp",
+   "publish_at": "2026-12-08T06:30:00+05:30",
+   "made": 1796634661,
+   "hook_style": "wait",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "fill",
    "length": "50s+",
    "slot": "06:30"
   }
