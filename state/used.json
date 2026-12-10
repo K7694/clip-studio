@@ -29,7 +29,8 @@
   "twitch:1156720818": 1796634654.1723285,
   "twitch:4028491460": 1796634657.8723116,
   "twitch:2603958579": 1796634661.0068672,
-  "twitch:4171065636": 1796729269.8175938
+  "twitch:4171065636": 1796729269.8175938,
+  "twitch:725799379": 1796914610.6430695
  },
  "used_windows": {},
  "last_posted": {
@@ -46,7 +47,8 @@
   "stableronaldo": 1796634654.1723285,
   "jasontheween": 1796634657.8723116,
   "LIRIK": 1796634661.0068672,
-  "CohhCarnage": 1796729269.8175938
+  "CohhCarnage": 1796729269.8175938,
+  "Ludwig": 1796914610.6430695
  },
  "uploads": [
   {
@@ -61,8 +63,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 236.4,
-    "at": 1796728865
+    "age_h": 287.9,
+    "at": 1796914434
    },
    "views_48h": 8,
    "retention": {
@@ -89,8 +91,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 234.4,
-    "at": 1796728865
+    "age_h": 285.9,
+    "at": 1796914434
    },
    "views_48h": 2,
    "retention": {
@@ -117,8 +119,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 231.4,
-    "at": 1796728865
+    "age_h": 282.9,
+    "at": 1796914434
    },
    "views_48h": 2,
    "retention": {
@@ -145,8 +147,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 210.4,
-    "at": 1796728865
+    "age_h": 261.9,
+    "at": 1796914434
    },
    "views_48h": 0
   },
@@ -169,8 +171,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 207.4,
-    "at": 1796728865
+    "age_h": 258.9,
+    "at": 1796914434
    },
    "views_48h": 0
   },
@@ -193,8 +195,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 202.4,
-    "at": 1796728865
+    "age_h": 253.9,
+    "at": 1796914434
    },
    "views_48h": 0,
    "retention": {
@@ -221,8 +223,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 186.4,
-    "at": 1796728865
+    "age_h": 237.9,
+    "at": 1796914434
    },
    "views_48h": 1,
    "retention": {
@@ -249,8 +251,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 183.4,
-    "at": 1796728865
+    "age_h": 234.9,
+    "at": 1796914434
    },
    "views_48h": 0
   },
@@ -273,12 +275,12 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 178.4,
-    "at": 1796728865
+    "age_h": 229.9,
+    "at": 1796914434
    },
    "retention": {
-    "avg_pct": 49.84,
-    "avg_sec": 27.0
+    "avg_pct": 47.95,
+    "avg_sec": 26.0
    },
    "views_48h": 28
   },
@@ -301,8 +303,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 159.4,
-    "at": 1796728865
+    "age_h": 210.9,
+    "at": 1796914434
    },
    "views_48h": 0
   },
@@ -321,12 +323,12 @@
    "length": "20-35s",
    "slot": "06:30",
    "stats": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 154.4,
-    "at": 1796728865
+    "age_h": 205.9,
+    "at": 1796914434
    },
    "views_48h": 0
   },
@@ -349,8 +351,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 138.4,
-    "at": 1796728865
+    "age_h": 189.9,
+    "at": 1796914434
    },
    "views_48h": 8,
    "retention": {
@@ -377,8 +379,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 135.4,
-    "at": 1796728865
+    "age_h": 186.9,
+    "at": 1796914434
    },
    "views_48h": 95,
    "retention": {
@@ -405,8 +407,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 130.4,
-    "at": 1796728865
+    "age_h": 181.9,
+    "at": 1796914434
    },
    "views_48h": 0,
    "retention": {
@@ -429,12 +431,12 @@
    "length": "50s+",
    "slot": "22:30",
    "stats": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 114.4,
-    "at": 1796728865
+    "age_h": 165.9,
+    "at": 1796914434
    },
    "views_48h": 6,
    "retention": {
@@ -461,8 +463,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 111.4,
-    "at": 1796728865
+    "age_h": 162.9,
+    "at": 1796914434
    },
    "views_48h": 0,
    "retention": {
@@ -489,8 +491,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 106.4,
-    "at": 1796728865
+    "age_h": 157.9,
+    "at": 1796914434
    },
    "views_48h": 2,
    "retention": {
@@ -513,17 +515,17 @@
    "length": "<20s",
    "slot": "22:30",
    "stats": {
-    "views": 44,
+    "views": 46,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 90.4,
-    "at": 1796728865
+    "age_h": 141.9,
+    "at": 1796914434
    },
    "views_48h": 28,
    "retention": {
-    "avg_pct": 113.84999999999998,
-    "avg_sec": 14.0
+    "avg_pct": 71.8,
+    "avg_sec": 9.0
    }
   },
   {
@@ -545,8 +547,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 87.4,
-    "at": 1796728865
+    "age_h": 138.9,
+    "at": 1796914434
    },
    "views_48h": 0,
    "retention": {
@@ -573,13 +575,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 82.4,
-    "at": 1796728865
+    "age_h": 133.9,
+    "at": 1796914434
    },
    "views_48h": 3,
    "retention": {
-    "avg_pct": 151.82,
-    "avg_sec": 16.0
+    "avg_pct": 107.73000000000002,
+    "avg_sec": 11.0
    }
   },
   {
@@ -601,13 +603,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 66.4,
-    "at": 1796728865
+    "age_h": 117.9,
+    "at": 1796914434
    },
    "views_48h": 6,
    "retention": {
-    "avg_pct": 13.530000000000001,
-    "avg_sec": 6.0
+    "avg_pct": 62.49,
+    "avg_sec": 31.0
    }
   },
   {
@@ -625,17 +627,17 @@
    "length": "<20s",
    "slot": "01:30",
    "stats": {
-    "views": 28,
+    "views": 29,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 63.4,
-    "at": 1796728865
+    "age_h": 114.9,
+    "at": 1796914434
    },
    "views_48h": 28,
    "retention": {
-    "avg_pct": 87.87,
-    "avg_sec": 17.0
+    "avg_pct": 64.64,
+    "avg_sec": 12.0
    }
   },
   {
@@ -657,8 +659,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 58.4,
-    "at": 1796728865
+    "age_h": 109.9,
+    "at": 1796914434
    },
    "views_48h": 3,
    "retention": {
@@ -681,12 +683,17 @@
    "length": "<20s",
    "slot": "22:30",
    "stats": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 42.4,
-    "at": 1796728865
+    "age_h": 93.9,
+    "at": 1796914434
+   },
+   "views_48h": 5,
+   "retention": {
+    "avg_pct": 11.31,
+    "avg_sec": 1.0
    }
   },
   {
@@ -708,8 +715,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 39.4,
-    "at": 1796728865
+    "age_h": 90.9,
+    "at": 1796914434
+   },
+   "views_48h": 1,
+   "retention": {
+    "avg_pct": 0.0,
+    "avg_sec": 0.0
    }
   },
   {
@@ -731,8 +743,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 34.4,
-    "at": 1796728865
+    "age_h": 85.9,
+    "at": 1796914434
+   },
+   "views_48h": 3,
+   "retention": {
+    "avg_pct": 10.71,
+    "avg_sec": 6.0
    }
   },
   {
@@ -756,9 +773,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 18.4,
-    "at": 1796728865
-   }
+    "age_h": 69.9,
+    "at": 1796914434
+   },
+   "views_48h": 0
   },
   {
    "youtube": "Ze3FY5tGKdM",
@@ -781,9 +799,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 15.4,
-    "at": 1796728865
-   }
+    "age_h": 66.9,
+    "at": 1796914434
+   },
+   "views_48h": 0
   },
   {
    "youtube": "k8eEH0917CM",
@@ -806,9 +825,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 10.4,
-    "at": 1796728865
-   }
+    "age_h": 61.9,
+    "at": 1796914434
+   },
+   "views_48h": 0
   },
   {
    "youtube": "p_-K4D2MuWw",
@@ -825,6 +845,31 @@
    "teaser": false,
    "layout": "facecam",
    "length": "50s+",
+   "slot": "22:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 45.9,
+    "at": 1796914434
+   }
+  },
+  {
+   "youtube": "DhJqZq5Fzh8",
+   "streamer": "Ludwig",
+   "login": "ludwig",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 Ludwig's Funny Rage Moment 😱 #GTA6 #shorts",
+   "hook": "LUDWIG CAN'T TAKE THIS",
+   "source": "https://www.twitch.tv/ludwig/clip/AffluentSavageSageFloof-4bYi3a1D495j_Aoo",
+   "publish_at": "2026-12-10T22:30:00+05:30",
+   "made": 1796914610,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "<20s",
    "slot": "22:30"
   }
  ]
