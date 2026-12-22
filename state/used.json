@@ -32,7 +32,9 @@
   "twitch:4171065636": 1796729269.8175938,
   "twitch:725799379": 1796914610.6430695,
   "twitch:2091112809": 1797187013.4200542,
-  "twitch:3718689427": 1797923619.798295
+  "twitch:3718689427": 1797923619.798295,
+  "twitch:899026078": 1797937259.1852543,
+  "twitch:1400010598": 1797937263.909013
  },
  "used_windows": {},
  "last_posted": {
@@ -50,7 +52,9 @@
   "jasontheween": 1796634657.8723116,
   "LIRIK": 1796634661.0068672,
   "CohhCarnage": 1797187013.4200542,
-  "Ludwig": 1796914610.6430695
+  "Ludwig": 1796914610.6430695,
+  "Lacy": 1797937259.1852543,
+  "KaiCenat": 1797937263.909013
  },
  "uploads": [
   {
@@ -305,8 +309,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 491.1,
-    "at": 1797923228
+    "age_h": 494.9,
+    "at": 1797936700
    },
    "views_48h": 0
   },
@@ -329,8 +333,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 486.1,
-    "at": 1797923228
+    "age_h": 489.9,
+    "at": 1797936700
    },
    "views_48h": 0,
    "retention": {
@@ -357,8 +361,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 470.1,
-    "at": 1797923228
+    "age_h": 473.9,
+    "at": 1797936700
    },
    "views_48h": 8,
    "retention": {
@@ -385,8 +389,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 467.1,
-    "at": 1797923228
+    "age_h": 470.9,
+    "at": 1797936700
    },
    "views_48h": 95,
    "retention": {
@@ -413,8 +417,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 462.1,
-    "at": 1797923228
+    "age_h": 465.9,
+    "at": 1797936700
    },
    "views_48h": 0,
    "retention": {
@@ -441,8 +445,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 446.1,
-    "at": 1797923228
+    "age_h": 449.9,
+    "at": 1797936700
    },
    "views_48h": 6,
    "retention": {
@@ -469,8 +473,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 443.1,
-    "at": 1797923228
+    "age_h": 446.9,
+    "at": 1797936700
    },
    "views_48h": 0,
    "retention": {
@@ -497,8 +501,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 438.1,
-    "at": 1797923228
+    "age_h": 441.9,
+    "at": 1797936700
    },
    "views_48h": 2,
    "retention": {
@@ -525,8 +529,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 422.1,
-    "at": 1797923228
+    "age_h": 425.9,
+    "at": 1797936700
    },
    "views_48h": 28,
    "retention": {
@@ -553,8 +557,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 419.1,
-    "at": 1797923228
+    "age_h": 422.9,
+    "at": 1797936700
    },
    "views_48h": 0,
    "retention": {
@@ -581,8 +585,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 414.1,
-    "at": 1797923228
+    "age_h": 417.9,
+    "at": 1797936700
    },
    "views_48h": 3,
    "retention": {
@@ -609,8 +613,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 398.1,
-    "at": 1797923228
+    "age_h": 401.9,
+    "at": 1797936700
    },
    "views_48h": 6,
    "retention": {
@@ -637,8 +641,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 395.1,
-    "at": 1797923228
+    "age_h": 398.9,
+    "at": 1797936700
    },
    "views_48h": 28,
    "retention": {
@@ -665,8 +669,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 390.1,
-    "at": 1797923228
+    "age_h": 393.9,
+    "at": 1797936700
    },
    "views_48h": 3,
    "retention": {
@@ -693,8 +697,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 374.1,
-    "at": 1797923228
+    "age_h": 377.9,
+    "at": 1797936700
    },
    "views_48h": 5,
    "retention": {
@@ -721,8 +725,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 371.1,
-    "at": 1797923228
+    "age_h": 374.9,
+    "at": 1797936700
    },
    "views_48h": 1,
    "retention": {
@@ -749,8 +753,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 366.1,
-    "at": 1797923228
+    "age_h": 369.9,
+    "at": 1797936700
    },
    "views_48h": 3,
    "retention": {
@@ -779,8 +783,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 350.1,
-    "at": 1797923228
+    "age_h": 353.9,
+    "at": 1797936700
    },
    "views_48h": 0
   },
@@ -805,8 +809,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 347.1,
-    "at": 1797923228
+    "age_h": 350.9,
+    "at": 1797936700
    },
    "views_48h": 0
   },
@@ -831,8 +835,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 342.1,
-    "at": 1797923228
+    "age_h": 345.9,
+    "at": 1797936700
    },
    "views_48h": 0
   },
@@ -857,8 +861,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 326.1,
-    "at": 1797923228
+    "age_h": 329.9,
+    "at": 1797936700
    },
    "views_48h": 0
   },
@@ -883,8 +887,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 278.1,
-    "at": 1797923228
+    "age_h": 281.9,
+    "at": 1797936700
    },
    "views_48h": 5,
    "retention": {
@@ -913,8 +917,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 203.1,
-    "at": 1797923228
+    "age_h": 206.9,
+    "at": 1797936700
    },
    "views_48h": 4,
    "retention": {
@@ -938,6 +942,40 @@
    "layout": "facecam",
    "length": "35-50s",
    "slot": "22:30"
+  },
+  {
+   "youtube": "RK-_opDRBtk",
+   "streamer": "Lacy",
+   "login": "lacy",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 Lacy reacts to 61% surprise 😂 #GTA6 #shorts",
+   "hook": "LACY'S 61% REACTION",
+   "source": "https://www.twitch.tv/lacy/clip/CloudyJoyousAlmondBibleThump--4P8K4-5MiTiWMjA",
+   "publish_at": "2026-12-23T01:30:00+05:30",
+   "made": 1797937259,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "35-50s",
+   "slot": "01:30"
+  },
+  {
+   "youtube": "PnbbhBJlxcw",
+   "streamer": "KaiCenat",
+   "login": "kaicenat",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 KaiCenat: He Has To Restart! #GTA6 #shorts",
+   "hook": "He has to restart!",
+   "source": "https://www.twitch.tv/kaicenat/clip/ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
+   "publish_at": "2026-12-23T06:30:00+05:30",
+   "made": 1797937263,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "06:30"
   }
  ]
 }
