@@ -1,8 +1,8 @@
 # 📈 clip-studio learning report
-_Updated 14 Dec 2026 00:06 IST — rewritten after every run._
+_Updated 22 Dec 2026 12:43 IST — rewritten after every run._
 
-- **Shorts uploaded:** 32  ·  measured (≥24 h old): 31
-- **Total views:** 273  ·  this month: 254 (goal 10,000)
+- **Shorts uploaded:** 33  ·  measured (≥24 h old): 32
+- **Total views:** 299  ·  this month: 280 (goal 10,000)
 - **Mode:** learning — favours what's working, still tries something new every day.
 
 ### Top Shorts
@@ -10,10 +10,10 @@ _Updated 14 Dec 2026 00:06 IST — rewritten after every run._
 | Views | Title | Streamer | Hook |
 |---|---|---|---|
 | 96 | [CaseOh Explains the Forbidden 'Keys' 🔥 #shorts](https://youtu.be/Ggn5zNSLEGM) | CaseOh | viewer clip title |
-| 47 | [Asmongold talks trans chill effect 🤔 #shorts](https://youtu.be/JxMaXFGy12g) | Asmongold | <name> reaction line |
+| 53 | [Asmongold talks trans chill effect 🤔 #shorts](https://youtu.be/JxMaXFGy12g) | Asmongold | <name> reaction line |
 | 34 | [Asmongold Reacts to Car Crash While Reading Chat 😲 #shorts](https://youtu.be/GdlGBa76CsY) | Asmongold | WAIT FOR IT… |
-| 29 | [CaseOh dies after 20-foot tall surprise 😱 #shorts](https://youtu.be/hSPIUNf5rNE) | CaseOh | streamer's own line |
-| 12 | [summit1g: Summit Crashout On Snipers #shorts](https://youtu.be/ipd9sMqQrG8) | summit1g | – |
+| 30 | [CaseOh dies after 20-foot tall surprise 😱 #shorts](https://youtu.be/hSPIUNf5rNE) | CaseOh | streamer's own line |
+| 17 | [GTA 6 Ludwig's Funny Rage Moment 😱 #GTA6 #shorts](https://youtu.be/DhJqZq5Fzh8) | Ludwig | <name> reaction line |
 
 ### By Streamer
 
@@ -25,30 +25,30 @@ _Updated 14 Dec 2026 00:06 IST — rewritten after every run._
 | xQc | 4 | 4 | 4 | 8 |
 | summit1g | 5 | 5 | 3 | 8 |
 | Tarik | 2 | 2 | 2 | 5 |
+| CohhCarnage | 2 | 2 | 2 | 4 |
 | Buddha | 2 | 2 | 2 | 3 |
 | shroud | 1 | 1 | 1 | 1 |
 | Kai Cenat | 3 | 3 | 0 | 2 |
-| Jynxzi | 1 | 1 | 0 | 0 |
+| Jynxzi | 2 | 1 | 0 | 0 |
 | Stable Ronaldo | 1 | 1 | 0 | 0 |
 | stableronaldo | 1 | 1 | 0 | 0 |
 | jasontheween | 1 | 1 | 0 | 0 |
 | LIRIK | 1 | 1 | 0 | 0 |
-| CohhCarnage | 2 | 1 | 0 | 0 |
 
 ### By Hook style
 
 | Hook style | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
 | WAIT FOR IT… | 10 | 10 | 2 | 28 |
-| viewer clip title | 10 | 10 | 2 | 95 |
+| viewer clip title | 11 | 10 | 2 | 95 |
 | streamer's own line | 4 | 4 | 2 | 28 |
-| <name> reaction line | 7 | 6 | 0 | 28 |
+| <name> reaction line | 7 | 7 | 1 | 28 |
 
 ### By Flash-forward opener
 
 | Flash-forward opener | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| no | 21 | 20 | 3 | 95 |
+| no | 22 | 21 | 3 | 95 |
 | yes | 10 | 10 | 0 | 28 |
 
 ### By Length
@@ -56,21 +56,21 @@ _Updated 14 Dec 2026 00:06 IST — rewritten after every run._
 | Length | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
 | <20s | 7 | 7 | 5 | 28 |
-| 50s+ | 8 | 7 | 3 | 28 |
-| 35-50s | 5 | 5 | 3 | 95 |
+| 50s+ | 8 | 8 | 4 | 28 |
+| 35-50s | 6 | 5 | 3 | 95 |
 | 20-35s | 11 | 11 | 0 | 2 |
 
 ### By Publish time (IST)
 
 | Publish time (IST) | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| 22:30 | 11 | 11 | 5 | 28 |
+| 22:30 | 12 | 11 | 5 | 28 |
 | 06:30 | 9 | 9 | 2 | 28 |
-| 01:30 | 11 | 10 | 0 | 95 |
+| 01:30 | 11 | 11 | 0 | 95 |
 
 ### By Layout
 
 | Layout | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| facecam | 25 | 24 | 2 | 28 |
+| facecam | 26 | 25 | 2 | 28 |
 | fill | 6 | 6 | 0 | 95 |
