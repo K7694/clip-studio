@@ -34,7 +34,9 @@
   "twitch:2091112809": 1797187013.4200542,
   "twitch:3718689427": 1797923619.798295,
   "twitch:899026078": 1797937259.1852543,
-  "twitch:1400010598": 1797937263.909013
+  "twitch:1400010598": 1797937263.909013,
+  "twitch:1338304779": 1798008315.348635,
+  "twitch:366364593": 1798008318.1977212
  },
  "used_windows": {},
  "last_posted": {
@@ -51,10 +53,11 @@
   "stableronaldo": 1796634654.1723285,
   "jasontheween": 1796634657.8723116,
   "LIRIK": 1796634661.0068672,
-  "CohhCarnage": 1797187013.4200542,
+  "CohhCarnage": 1798008315.348635,
   "Ludwig": 1796914610.6430695,
   "Lacy": 1797937259.1852543,
-  "KaiCenat": 1797937263.909013
+  "KaiCenat": 1797937263.909013,
+  "Agent00": 1798008318.1977212
  },
  "uploads": [
   {
@@ -361,8 +364,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 473.9,
-    "at": 1797936700
+    "age_h": 493.6,
+    "at": 1798007864
    },
    "views_48h": 8,
    "retention": {
@@ -389,8 +392,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 470.9,
-    "at": 1797936700
+    "age_h": 490.6,
+    "at": 1798007864
    },
    "views_48h": 95,
    "retention": {
@@ -417,8 +420,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 465.9,
-    "at": 1797936700
+    "age_h": 485.6,
+    "at": 1798007864
    },
    "views_48h": 0,
    "retention": {
@@ -445,8 +448,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 449.9,
-    "at": 1797936700
+    "age_h": 469.6,
+    "at": 1798007864
    },
    "views_48h": 6,
    "retention": {
@@ -473,8 +476,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 446.9,
-    "at": 1797936700
+    "age_h": 466.6,
+    "at": 1798007864
    },
    "views_48h": 0,
    "retention": {
@@ -501,8 +504,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 441.9,
-    "at": 1797936700
+    "age_h": 461.6,
+    "at": 1798007864
    },
    "views_48h": 2,
    "retention": {
@@ -529,12 +532,12 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 425.9,
-    "at": 1797936700
+    "age_h": 445.6,
+    "at": 1798007864
    },
    "views_48h": 28,
    "retention": {
-    "avg_pct": 80.96,
+    "avg_pct": 82.52,
     "avg_sec": 10.0
    }
   },
@@ -557,8 +560,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 422.9,
-    "at": 1797936700
+    "age_h": 442.6,
+    "at": 1798007864
    },
    "views_48h": 0,
    "retention": {
@@ -585,8 +588,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 417.9,
-    "at": 1797936700
+    "age_h": 437.6,
+    "at": 1798007864
    },
    "views_48h": 3,
    "retention": {
@@ -613,8 +616,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 401.9,
-    "at": 1797936700
+    "age_h": 421.6,
+    "at": 1798007864
    },
    "views_48h": 6,
    "retention": {
@@ -641,8 +644,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 398.9,
-    "at": 1797936700
+    "age_h": 418.6,
+    "at": 1798007864
    },
    "views_48h": 28,
    "retention": {
@@ -669,8 +672,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 393.9,
-    "at": 1797936700
+    "age_h": 413.6,
+    "at": 1798007864
    },
    "views_48h": 3,
    "retention": {
@@ -697,13 +700,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 377.9,
-    "at": 1797936700
+    "age_h": 397.6,
+    "at": 1798007864
    },
    "views_48h": 5,
    "retention": {
-    "avg_pct": 11.31,
-    "avg_sec": 1.0
+    "avg_pct": 50.23,
+    "avg_sec": 6.0
    }
   },
   {
@@ -725,8 +728,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 374.9,
-    "at": 1797936700
+    "age_h": 394.6,
+    "at": 1798007864
    },
    "views_48h": 1,
    "retention": {
@@ -753,8 +756,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 369.9,
-    "at": 1797936700
+    "age_h": 389.6,
+    "at": 1798007864
    },
    "views_48h": 3,
    "retention": {
@@ -783,8 +786,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 353.9,
-    "at": 1797936700
+    "age_h": 373.6,
+    "at": 1798007864
    },
    "views_48h": 0
   },
@@ -809,8 +812,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 350.9,
-    "at": 1797936700
+    "age_h": 370.6,
+    "at": 1798007864
    },
    "views_48h": 0
   },
@@ -835,8 +838,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 345.9,
-    "at": 1797936700
+    "age_h": 365.6,
+    "at": 1798007864
    },
    "views_48h": 0
   },
@@ -861,8 +864,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 329.9,
-    "at": 1797936700
+    "age_h": 349.6,
+    "at": 1798007864
    },
    "views_48h": 0
   },
@@ -887,13 +890,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 281.9,
-    "at": 1797936700
+    "age_h": 301.6,
+    "at": 1798007864
    },
    "views_48h": 5,
    "retention": {
-    "avg_pct": 95.04,
-    "avg_sec": 11.0
+    "avg_pct": 123.65000000000002,
+    "avg_sec": 14.0
    }
   },
   {
@@ -917,8 +920,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 206.9,
-    "at": 1797936700
+    "age_h": 226.6,
+    "at": 1798007864
    },
    "views_48h": 4,
    "retention": {
@@ -941,7 +944,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "35-50s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 13.6,
+    "at": 1798007864
+   }
   },
   {
    "youtube": "RK-_opDRBtk",
@@ -958,7 +969,15 @@
    "teaser": true,
    "layout": "facecam",
    "length": "35-50s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 10.6,
+    "at": 1798007864
+   }
   },
   {
    "youtube": "PnbbhBJlxcw",
@@ -975,7 +994,49 @@
    "teaser": true,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "06:30"
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 5.6,
+    "at": 1798007864
+   }
+  },
+  {
+   "youtube": "gXJkJ9obi-A",
+   "streamer": "CohhCarnage",
+   "login": "cohhcarnage",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6: CohhCarnage Confused Over Worth It 🤔 #GTA6 #shorts",
+   "hook": "COHHCARNAGE WONDERING IF IT'S WORTH",
+   "source": "https://www.twitch.tv/cohhcarnage/clip/ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ",
+   "publish_at": "2026-12-23T22:30:00+05:30",
+   "made": 1798008315,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "50s+",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "mCE_GLexY7I",
+   "streamer": "Agent00",
+   "login": "agent00",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 Agent00: Unlimited Focus Escape Trick 😲 #GTA6 #shorts",
+   "hook": "Agent00 Can't Crash With Focus",
+   "source": "https://www.twitch.tv/agent00/clip/CleanHelpfulPeanutDancingBanana-Pg-rif1eFuYeFt87",
+   "publish_at": "2026-12-24T01:30:00+05:30",
+   "made": 1798008318,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "01:30"
   }
  ]
 }
