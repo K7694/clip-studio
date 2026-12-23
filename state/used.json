@@ -36,7 +36,8 @@
   "twitch:899026078": 1797937259.1852543,
   "twitch:1400010598": 1797937263.909013,
   "twitch:1338304779": 1798008315.348635,
-  "twitch:366364593": 1798008318.1977212
+  "twitch:366364593": 1798008318.1977212,
+  "twitch:762039766": 1798023933.7155235
  },
  "used_windows": {},
  "last_posted": {
@@ -57,7 +58,8 @@
   "Ludwig": 1796914610.6430695,
   "Lacy": 1797937259.1852543,
   "KaiCenat": 1797937263.909013,
-  "Agent00": 1798008318.1977212
+  "Agent00": 1798008318.1977212,
+  "Fanum": 1798023933.7155235
  },
  "uploads": [
   {
@@ -364,8 +366,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 493.6,
-    "at": 1798007864
+    "age_h": 498.0,
+    "at": 1798023488
    },
    "views_48h": 8,
    "retention": {
@@ -392,8 +394,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 490.6,
-    "at": 1798007864
+    "age_h": 495.0,
+    "at": 1798023488
    },
    "views_48h": 95,
    "retention": {
@@ -420,8 +422,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 485.6,
-    "at": 1798007864
+    "age_h": 490.0,
+    "at": 1798023488
    },
    "views_48h": 0,
    "retention": {
@@ -448,8 +450,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 469.6,
-    "at": 1798007864
+    "age_h": 474.0,
+    "at": 1798023488
    },
    "views_48h": 6,
    "retention": {
@@ -476,8 +478,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 466.6,
-    "at": 1798007864
+    "age_h": 471.0,
+    "at": 1798023488
    },
    "views_48h": 0,
    "retention": {
@@ -504,8 +506,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 461.6,
-    "at": 1798007864
+    "age_h": 466.0,
+    "at": 1798023488
    },
    "views_48h": 2,
    "retention": {
@@ -532,8 +534,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 445.6,
-    "at": 1798007864
+    "age_h": 450.0,
+    "at": 1798023488
    },
    "views_48h": 28,
    "retention": {
@@ -560,8 +562,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 442.6,
-    "at": 1798007864
+    "age_h": 447.0,
+    "at": 1798023488
    },
    "views_48h": 0,
    "retention": {
@@ -588,8 +590,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 437.6,
-    "at": 1798007864
+    "age_h": 442.0,
+    "at": 1798023488
    },
    "views_48h": 3,
    "retention": {
@@ -616,8 +618,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 421.6,
-    "at": 1798007864
+    "age_h": 426.0,
+    "at": 1798023488
    },
    "views_48h": 6,
    "retention": {
@@ -644,8 +646,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 418.6,
-    "at": 1798007864
+    "age_h": 423.0,
+    "at": 1798023488
    },
    "views_48h": 28,
    "retention": {
@@ -672,8 +674,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 413.6,
-    "at": 1798007864
+    "age_h": 418.0,
+    "at": 1798023488
    },
    "views_48h": 3,
    "retention": {
@@ -700,8 +702,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 397.6,
-    "at": 1798007864
+    "age_h": 402.0,
+    "at": 1798023488
    },
    "views_48h": 5,
    "retention": {
@@ -728,8 +730,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 394.6,
-    "at": 1798007864
+    "age_h": 399.0,
+    "at": 1798023488
    },
    "views_48h": 1,
    "retention": {
@@ -756,8 +758,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 389.6,
-    "at": 1798007864
+    "age_h": 394.0,
+    "at": 1798023488
    },
    "views_48h": 3,
    "retention": {
@@ -786,8 +788,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 373.6,
-    "at": 1798007864
+    "age_h": 378.0,
+    "at": 1798023488
    },
    "views_48h": 0
   },
@@ -812,8 +814,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 370.6,
-    "at": 1798007864
+    "age_h": 375.0,
+    "at": 1798023488
    },
    "views_48h": 0
   },
@@ -838,8 +840,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 365.6,
-    "at": 1798007864
+    "age_h": 370.0,
+    "at": 1798023488
    },
    "views_48h": 0
   },
@@ -864,8 +866,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 349.6,
-    "at": 1798007864
+    "age_h": 354.0,
+    "at": 1798023488
    },
    "views_48h": 0
   },
@@ -890,8 +892,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 301.6,
-    "at": 1798007864
+    "age_h": 306.0,
+    "at": 1798023488
    },
    "views_48h": 5,
    "retention": {
@@ -920,8 +922,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 226.6,
-    "at": 1798007864
+    "age_h": 231.0,
+    "at": 1798023488
    },
    "views_48h": 4,
    "retention": {
@@ -950,8 +952,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 13.6,
-    "at": 1798007864
+    "age_h": 18.0,
+    "at": 1798023488
    }
   },
   {
@@ -971,12 +973,12 @@
    "length": "35-50s",
    "slot": "01:30",
    "stats": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 10.6,
-    "at": 1798007864
+    "age_h": 15.0,
+    "at": 1798023488
    }
   },
   {
@@ -1000,8 +1002,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 5.6,
-    "at": 1798007864
+    "age_h": 10.0,
+    "at": 1798023488
    }
   },
   {
@@ -1037,6 +1039,23 @@
    "layout": "facecam",
    "length": "20-35s",
    "slot": "01:30"
+  },
+  {
+   "youtube": "17Sk3mCpeWs",
+   "streamer": "Fanum",
+   "login": "fanum",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 Fanum Epic Glitch: 아니야 이거 #GTA6 #shorts",
+   "hook": "No way, this is crazy",
+   "source": "https://www.twitch.tv/fanum/clip/UgliestAmericanTitanStrawBeary-8JHNMFLJAMT6GxnL",
+   "publish_at": "2026-12-24T06:30:00+05:30",
+   "made": 1798023933,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "06:30"
   }
  ]
 }
