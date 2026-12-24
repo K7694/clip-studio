@@ -1,8 +1,8 @@
 # 📈 clip-studio learning report
-_Updated 24 Dec 2026 12:27 IST — rewritten after every run._
+_Updated 24 Dec 2026 16:35 IST — rewritten after every run._
 
-- **Shorts uploaded:** 40  ·  measured (≥24 h old): 35
-- **Total views:** 323  ·  this month: 304 (goal 10,000)
+- **Shorts uploaded:** 41  ·  measured (≥24 h old): 35
+- **Total views:** 326  ·  this month: 307 (goal 10,000)
 - **Mode:** learning — favours what's working, still tries something new every day.
 
 ### Top Shorts
@@ -39,6 +39,7 @@ _Updated 24 Dec 2026 12:27 IST — rewritten after every run._
 | Agent00 | 1 | 0 | – | – |
 | Fanum | 1 | 0 | – | – |
 | caseoh_ | 1 | 0 | – | – |
+| PENTA | 1 | 0 | – | – |
 
 ### By Hook style
 
@@ -47,20 +48,20 @@ _Updated 24 Dec 2026 12:27 IST — rewritten after every run._
 | <name> reaction line | 10 | 8 | 2 | 28 |
 | WAIT FOR IT… | 10 | 10 | 2 | 28 |
 | streamer's own line | 7 | 5 | 2 | 28 |
-| viewer clip title | 12 | 11 | 1 | 95 |
+| viewer clip title | 13 | 11 | 1 | 95 |
 
 ### By Flash-forward opener
 
 | Flash-forward opener | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| no | 27 | 22 | 3 | 95 |
+| no | 28 | 22 | 3 | 95 |
 | yes | 12 | 12 | 0 | 28 |
 
 ### By Length
 
 | Length | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| <20s | 7 | 7 | 5 | 28 |
+| <20s | 8 | 7 | 5 | 28 |
 | 50s+ | 10 | 8 | 4 | 28 |
 | 35-50s | 7 | 7 | 3 | 95 |
 | 20-35s | 15 | 12 | 0 | 2 |
@@ -70,12 +71,12 @@ _Updated 24 Dec 2026 12:27 IST — rewritten after every run._
 | Publish time (IST) | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
 | 22:30 | 14 | 12 | 4 | 28 |
-| 06:30 | 11 | 10 | 2 | 28 |
+| 06:30 | 12 | 10 | 2 | 28 |
 | 01:30 | 14 | 12 | 0 | 95 |
 
 ### By Layout
 
 | Layout | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| facecam | 33 | 28 | 2 | 28 |
+| facecam | 34 | 28 | 2 | 28 |
 | fill | 6 | 6 | 0 | 95 |
