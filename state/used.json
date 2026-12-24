@@ -37,7 +37,9 @@
   "twitch:1400010598": 1797937263.909013,
   "twitch:1338304779": 1798008315.348635,
   "twitch:366364593": 1798008318.1977212,
-  "twitch:762039766": 1798023933.7155235
+  "twitch:762039766": 1798023933.7155235,
+  "twitch:2950653952": 1798095422.4407625,
+  "twitch:4179114824": 1798095425.67711
  },
  "used_windows": {},
  "last_posted": {
@@ -47,7 +49,7 @@
   "Buddha": 1796348203.3005197,
   "CaseOh": 1796545385.1827805,
   "Jynxzi": 1797923619.798295,
-  "shroud": 1796029936.1541967,
+  "shroud": 1798095425.67711,
   "Tarik": 1796545380.8047018,
   "Asmongold": 1796348198.0672655,
   "Stable Ronaldo": 1796143895.622261,
@@ -59,7 +61,8 @@
   "Lacy": 1797937259.1852543,
   "KaiCenat": 1797937263.909013,
   "Agent00": 1798008318.1977212,
-  "Fanum": 1798023933.7155235
+  "Fanum": 1798023933.7155235,
+  "caseoh_": 1798095422.4407625
  },
  "uploads": [
   {
@@ -450,8 +453,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 474.0,
-    "at": 1798023488
+    "age_h": 493.8,
+    "at": 1798094923
    },
    "views_48h": 6,
    "retention": {
@@ -478,8 +481,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 471.0,
-    "at": 1798023488
+    "age_h": 490.8,
+    "at": 1798094923
    },
    "views_48h": 0,
    "retention": {
@@ -506,8 +509,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 466.0,
-    "at": 1798023488
+    "age_h": 485.8,
+    "at": 1798094923
    },
    "views_48h": 2,
    "retention": {
@@ -534,8 +537,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 450.0,
-    "at": 1798023488
+    "age_h": 469.8,
+    "at": 1798094923
    },
    "views_48h": 28,
    "retention": {
@@ -562,8 +565,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 447.0,
-    "at": 1798023488
+    "age_h": 466.8,
+    "at": 1798094923
    },
    "views_48h": 0,
    "retention": {
@@ -590,8 +593,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 442.0,
-    "at": 1798023488
+    "age_h": 461.8,
+    "at": 1798094923
    },
    "views_48h": 3,
    "retention": {
@@ -618,8 +621,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 426.0,
-    "at": 1798023488
+    "age_h": 445.8,
+    "at": 1798094923
    },
    "views_48h": 6,
    "retention": {
@@ -646,8 +649,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 423.0,
-    "at": 1798023488
+    "age_h": 442.8,
+    "at": 1798094923
    },
    "views_48h": 28,
    "retention": {
@@ -674,8 +677,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 418.0,
-    "at": 1798023488
+    "age_h": 437.8,
+    "at": 1798094923
    },
    "views_48h": 3,
    "retention": {
@@ -702,8 +705,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 402.0,
-    "at": 1798023488
+    "age_h": 421.8,
+    "at": 1798094923
    },
    "views_48h": 5,
    "retention": {
@@ -730,8 +733,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 399.0,
-    "at": 1798023488
+    "age_h": 418.8,
+    "at": 1798094923
    },
    "views_48h": 1,
    "retention": {
@@ -758,8 +761,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 394.0,
-    "at": 1798023488
+    "age_h": 413.8,
+    "at": 1798094923
    },
    "views_48h": 3,
    "retention": {
@@ -788,8 +791,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 378.0,
-    "at": 1798023488
+    "age_h": 397.8,
+    "at": 1798094923
    },
    "views_48h": 0
   },
@@ -814,8 +817,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 375.0,
-    "at": 1798023488
+    "age_h": 394.8,
+    "at": 1798094923
    },
    "views_48h": 0
   },
@@ -840,8 +843,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 370.0,
-    "at": 1798023488
+    "age_h": 389.8,
+    "at": 1798094923
    },
    "views_48h": 0
   },
@@ -866,8 +869,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 354.0,
-    "at": 1798023488
+    "age_h": 373.8,
+    "at": 1798094923
    },
    "views_48h": 0
   },
@@ -888,12 +891,12 @@
    "length": "<20s",
    "slot": "22:30",
    "stats": {
-    "views": 17,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 306.0,
-    "at": 1798023488
+    "age_h": 325.8,
+    "at": 1798094923
    },
    "views_48h": 5,
    "retention": {
@@ -922,8 +925,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 231.0,
-    "at": 1798023488
+    "age_h": 250.8,
+    "at": 1798094923
    },
    "views_48h": 4,
    "retention": {
@@ -948,12 +951,12 @@
    "length": "35-50s",
    "slot": "22:30",
    "stats": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 18.0,
-    "at": 1798023488
+    "age_h": 37.8,
+    "at": 1798094923
    }
   },
   {
@@ -973,12 +976,12 @@
    "length": "35-50s",
    "slot": "01:30",
    "stats": {
-    "views": 4,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 15.0,
-    "at": 1798023488
+    "age_h": 34.8,
+    "at": 1798094923
    }
   },
   {
@@ -998,12 +1001,12 @@
    "length": "20-35s",
    "slot": "06:30",
    "stats": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 10.0,
-    "at": 1798023488
+    "age_h": 29.8,
+    "at": 1798094923
    }
   },
   {
@@ -1021,7 +1024,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "50s+",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 13.8,
+    "at": 1798094923
+   }
   },
   {
    "youtube": "mCE_GLexY7I",
@@ -1038,7 +1049,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 10.8,
+    "at": 1798094923
+   }
   },
   {
    "youtube": "17Sk3mCpeWs",
@@ -1055,7 +1074,49 @@
    "teaser": false,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "06:30"
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 5.8,
+    "at": 1798094923
+   }
+  },
+  {
+   "youtube": "rXRxn6OYORo",
+   "streamer": "caseoh_",
+   "login": "caseoh_",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 caseoh_ Concrete Truck Chaos #GTA6 #shorts",
+   "hook": "Concrete Truck Chaos Dialogue",
+   "source": "https://www.twitch.tv/caseoh_/clip/PrettiestFastHamJebaited-dmfYeM9YNFLNsFxB",
+   "publish_at": "2026-12-24T22:30:00+05:30",
+   "made": 1798095422,
+   "hook_style": "viewer",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "50s+",
+   "slot": "22:30"
+  },
+  {
+   "youtube": "Pj0c91DA_Bw",
+   "streamer": "shroud",
+   "login": "shroud",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 Shroud Epic Death: This Can't Be How I Go Down #GTA6 #shorts",
+   "hook": "Can't be how I go down",
+   "source": "https://www.twitch.tv/shroud/clip/SourUgliestDunlinMrDestructoid-Son28g7lNk3thdhH",
+   "publish_at": "2026-12-25T01:30:00+05:30",
+   "made": 1798095425,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "01:30"
   }
  ]
 }
