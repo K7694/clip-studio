@@ -40,7 +40,8 @@
   "twitch:762039766": 1798023933.7155235,
   "twitch:2950653952": 1798095422.4407625,
   "twitch:4179114824": 1798095425.67711,
-  "twitch:1925176121": 1798110306.886296
+  "twitch:1925176121": 1798110306.886296,
+  "twitch:487415600": 1798267952.643625
  },
  "used_windows": {},
  "last_posted": {
@@ -57,7 +58,7 @@
   "stableronaldo": 1796634654.1723285,
   "jasontheween": 1796634657.8723116,
   "LIRIK": 1796634661.0068672,
-  "CohhCarnage": 1798008315.348635,
+  "CohhCarnage": 1798267952.643625,
   "Ludwig": 1796914610.6430695,
   "Lacy": 1797937259.1852543,
   "KaiCenat": 1797937263.909013,
@@ -623,8 +624,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 450.0,
-    "at": 1798109875
+    "age_h": 493.8,
+    "at": 1798267614
    },
    "views_48h": 6,
    "retention": {
@@ -651,8 +652,8 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public",
-    "age_h": 447.0,
-    "at": 1798109875
+    "age_h": 490.8,
+    "at": 1798267614
    },
    "views_48h": 28,
    "retention": {
@@ -679,8 +680,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 442.0,
-    "at": 1798109875
+    "age_h": 485.8,
+    "at": 1798267614
    },
    "views_48h": 3,
    "retention": {
@@ -707,8 +708,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 426.0,
-    "at": 1798109875
+    "age_h": 469.8,
+    "at": 1798267614
    },
    "views_48h": 5,
    "retention": {
@@ -735,8 +736,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 423.0,
-    "at": 1798109875
+    "age_h": 466.8,
+    "at": 1798267614
    },
    "views_48h": 1,
    "retention": {
@@ -763,8 +764,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 418.0,
-    "at": 1798109875
+    "age_h": 461.8,
+    "at": 1798267614
    },
    "views_48h": 3,
    "retention": {
@@ -793,8 +794,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 402.0,
-    "at": 1798109875
+    "age_h": 445.8,
+    "at": 1798267614
    },
    "views_48h": 0
   },
@@ -819,8 +820,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 399.0,
-    "at": 1798109875
+    "age_h": 442.8,
+    "at": 1798267614
    },
    "views_48h": 0
   },
@@ -845,8 +846,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 394.0,
-    "at": 1798109875
+    "age_h": 437.8,
+    "at": 1798267614
    },
    "views_48h": 0
   },
@@ -871,8 +872,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 378.0,
-    "at": 1798109875
+    "age_h": 421.8,
+    "at": 1798267614
    },
    "views_48h": 0
   },
@@ -897,13 +898,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 330.0,
-    "at": 1798109875
+    "age_h": 373.8,
+    "at": 1798267614
    },
    "views_48h": 5,
    "retention": {
-    "avg_pct": 123.65000000000002,
-    "avg_sec": 14.0
+    "avg_pct": 125.63,
+    "avg_sec": 15.0
    }
   },
   {
@@ -927,8 +928,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 255.0,
-    "at": 1798109875
+    "age_h": 298.8,
+    "at": 1798267614
    },
    "views_48h": 4,
    "retention": {
@@ -957,8 +958,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 42.0,
-    "at": 1798109875
+    "age_h": 85.8,
+    "at": 1798267614
+   },
+   "views_48h": 1,
+   "retention": {
+    "avg_pct": 100.41,
+    "avg_sec": 39.0
    }
   },
   {
@@ -982,8 +988,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 39.0,
-    "at": 1798109875
+    "age_h": 82.8,
+    "at": 1798267614
+   },
+   "views_48h": 15,
+   "retention": {
+    "avg_pct": 225.61,
+    "avg_sec": 81.0
    }
   },
   {
@@ -1007,8 +1018,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 34.0,
-    "at": 1798109875
+    "age_h": 77.8,
+    "at": 1798267614
+   },
+   "views_48h": 2,
+   "retention": {
+    "avg_pct": 32.36,
+    "avg_sec": 10.0
    }
   },
   {
@@ -1028,13 +1044,14 @@
    "length": "50s+",
    "slot": "22:30",
    "stats": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 18.0,
-    "at": 1798109875
-   }
+    "age_h": 61.8,
+    "at": 1798267614
+   },
+   "views_48h": 1
   },
   {
    "youtube": "mCE_GLexY7I",
@@ -1053,12 +1070,17 @@
    "length": "20-35s",
    "slot": "01:30",
    "stats": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 15.0,
-    "at": 1798109875
+    "age_h": 58.8,
+    "at": 1798267614
+   },
+   "views_48h": 7,
+   "retention": {
+    "avg_pct": 45.9,
+    "avg_sec": 11.0
    }
   },
   {
@@ -1082,9 +1104,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 10.0,
-    "at": 1798109875
-   }
+    "age_h": 53.8,
+    "at": 1798267614
+   },
+   "views_48h": 0
   },
   {
    "youtube": "rXRxn6OYORo",
@@ -1101,7 +1124,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "50s+",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 37.8,
+    "at": 1798267614
+   }
   },
   {
    "youtube": "Pj0c91DA_Bw",
@@ -1118,7 +1149,15 @@
    "teaser": false,
    "layout": "facecam",
    "length": "20-35s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 34.8,
+    "at": 1798267614
+   }
   },
   {
    "youtube": "6Tn1blwEFhY",
@@ -1135,7 +1174,32 @@
    "teaser": false,
    "layout": "facecam",
    "length": "<20s",
-   "slot": "06:30"
+   "slot": "06:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 29.8,
+    "at": 1798267614
+   }
+  },
+  {
+   "youtube": "Mbo_rghlHNc",
+   "streamer": "CohhCarnage",
+   "login": "cohhcarnage",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 CohhCarnage NPC Rage Funny Moment #GTA6 #shorts",
+   "hook": "NPC Rage Insults CohhCarnage",
+   "source": "https://www.twitch.tv/cohhcarnage/clip/FantasticAlertChinchillaPunchTrees-BjVsOk3r6NYSS1ME",
+   "publish_at": "2026-12-26T22:30:00+05:30",
+   "made": 1798267952,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": true,
+   "layout": "facecam",
+   "length": "50s+",
+   "slot": "22:30"
   }
  ]
 }
