@@ -1,8 +1,8 @@
 # 📈 clip-studio learning report
-_Updated 26 Dec 2026 12:22 IST — rewritten after every run._
+_Updated 27 Dec 2026 12:14 IST — rewritten after every run._
 
-- **Shorts uploaded:** 42  ·  measured (≥24 h old): 41
-- **Total views:** 329  ·  this month: 310 (goal 10,000)
+- **Shorts uploaded:** 43  ·  measured (≥24 h old): 41
+- **Total views:** 334  ·  this month: 315 (goal 10,000)
 - **Mode:** learning — favours what's working, still tries something new every day.
 
 ### Top Shorts
@@ -37,7 +37,7 @@ _Updated 26 Dec 2026 12:22 IST — rewritten after every run._
 | stableronaldo | 1 | 1 | 0 | 0 |
 | jasontheween | 1 | 1 | 0 | 0 |
 | LIRIK | 1 | 1 | 0 | 0 |
-| Fanum | 1 | 1 | 0 | 0 |
+| Fanum | 2 | 1 | 0 | 0 |
 | caseoh_ | 1 | 1 | 0 | 0 |
 | PENTA | 1 | 1 | 0 | 0 |
 
@@ -46,7 +46,7 @@ _Updated 26 Dec 2026 12:22 IST — rewritten after every run._
 | Hook style | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
 | <name> reaction line | 11 | 10 | 2 | 28 |
-| WAIT FOR IT… | 10 | 10 | 2 | 28 |
+| WAIT FOR IT… | 11 | 10 | 2 | 28 |
 | viewer clip title | 13 | 13 | 1 | 95 |
 | streamer's own line | 7 | 7 | 0 | 28 |
 
@@ -54,7 +54,7 @@ _Updated 26 Dec 2026 12:22 IST — rewritten after every run._
 
 | Flash-forward opener | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| no | 28 | 28 | 2 | 95 |
+| no | 29 | 28 | 2 | 95 |
 | yes | 13 | 12 | 0 | 28 |
 
 ### By Length
@@ -64,13 +64,13 @@ _Updated 26 Dec 2026 12:22 IST — rewritten after every run._
 | <20s | 8 | 8 | 4 | 28 |
 | 35-50s | 7 | 7 | 3 | 95 |
 | 50s+ | 11 | 10 | 2 | 28 |
-| 20-35s | 15 | 15 | 0 | 7 |
+| 20-35s | 16 | 15 | 0 | 7 |
 
 ### By Publish time (IST)
 
 | Publish time (IST) | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| 22:30 | 15 | 14 | 2 | 28 |
+| 22:30 | 16 | 14 | 2 | 28 |
 | 06:30 | 12 | 12 | 1 | 28 |
 | 01:30 | 14 | 14 | 0 | 95 |
 
@@ -78,5 +78,5 @@ _Updated 26 Dec 2026 12:22 IST — rewritten after every run._
 
 | Layout | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| facecam | 35 | 34 | 2 | 28 |
+| facecam | 36 | 34 | 2 | 28 |
 | fill | 6 | 6 | 0 | 95 |
