@@ -1,7 +1,7 @@
 # 📈 clip-studio learning report
-_Updated 27 Dec 2026 12:14 IST — rewritten after every run._
+_Updated 27 Dec 2026 16:21 IST — rewritten after every run._
 
-- **Shorts uploaded:** 43  ·  measured (≥24 h old): 41
+- **Shorts uploaded:** 44  ·  measured (≥24 h old): 41
 - **Total views:** 334  ·  this month: 315 (goal 10,000)
 - **Mode:** learning — favours what's working, still tries something new every day.
 
@@ -31,7 +31,7 @@ _Updated 27 Dec 2026 12:14 IST — rewritten after every run._
 | Buddha | 2 | 2 | 2 | 3 |
 | CohhCarnage | 4 | 3 | 1 | 4 |
 | Jynxzi | 2 | 2 | 0 | 1 |
-| shroud | 2 | 2 | 0 | 1 |
+| shroud | 3 | 2 | 0 | 1 |
 | Kai Cenat | 3 | 3 | 0 | 2 |
 | Stable Ronaldo | 1 | 1 | 0 | 0 |
 | stableronaldo | 1 | 1 | 0 | 0 |
@@ -48,13 +48,13 @@ _Updated 27 Dec 2026 12:14 IST — rewritten after every run._
 | <name> reaction line | 11 | 10 | 2 | 28 |
 | WAIT FOR IT… | 11 | 10 | 2 | 28 |
 | viewer clip title | 13 | 13 | 1 | 95 |
-| streamer's own line | 7 | 7 | 0 | 28 |
+| streamer's own line | 8 | 7 | 0 | 28 |
 
 ### By Flash-forward opener
 
 | Flash-forward opener | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| no | 29 | 28 | 2 | 95 |
+| no | 30 | 28 | 2 | 95 |
 | yes | 13 | 12 | 0 | 28 |
 
 ### By Length
@@ -64,7 +64,7 @@ _Updated 27 Dec 2026 12:14 IST — rewritten after every run._
 | <20s | 8 | 8 | 4 | 28 |
 | 35-50s | 7 | 7 | 3 | 95 |
 | 50s+ | 11 | 10 | 2 | 28 |
-| 20-35s | 16 | 15 | 0 | 7 |
+| 20-35s | 17 | 15 | 0 | 7 |
 
 ### By Publish time (IST)
 
@@ -72,11 +72,11 @@ _Updated 27 Dec 2026 12:14 IST — rewritten after every run._
 |---|---|---|---|---|
 | 22:30 | 16 | 14 | 2 | 28 |
 | 06:30 | 12 | 12 | 1 | 28 |
-| 01:30 | 14 | 14 | 0 | 95 |
+| 01:30 | 15 | 14 | 0 | 95 |
 
 ### By Layout
 
 | Layout | Shorts | Measured | Median views | Best |
 |---|---|---|---|---|
-| facecam | 36 | 34 | 2 | 28 |
+| facecam | 37 | 34 | 2 | 28 |
 | fill | 6 | 6 | 0 | 95 |

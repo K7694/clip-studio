@@ -42,7 +42,8 @@
   "twitch:4179114824": 1798095425.67711,
   "twitch:1925176121": 1798110306.886296,
   "twitch:487415600": 1798267952.643625,
-  "twitch:2352588608": 1798353875.1744084
+  "twitch:2352588608": 1798353875.1744084,
+  "twitch:1502506886": 1798368673.3986983
  },
  "used_windows": {},
  "last_posted": {
@@ -52,7 +53,7 @@
   "Buddha": 1796348203.3005197,
   "CaseOh": 1796545385.1827805,
   "Jynxzi": 1797923619.798295,
-  "shroud": 1798095425.67711,
+  "shroud": 1798368673.3986983,
   "Tarik": 1796545380.8047018,
   "Asmongold": 1796348198.0672655,
   "Stable Ronaldo": 1796143895.622261,
@@ -709,8 +710,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 493.7,
-    "at": 1798353594
+    "age_h": 497.7,
+    "at": 1798368287
    },
    "views_48h": 5,
    "retention": {
@@ -737,8 +738,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 490.7,
-    "at": 1798353594
+    "age_h": 494.7,
+    "at": 1798368287
    },
    "views_48h": 1,
    "retention": {
@@ -765,8 +766,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 485.7,
-    "at": 1798353594
+    "age_h": 489.7,
+    "at": 1798368287
    },
    "views_48h": 3,
    "retention": {
@@ -795,8 +796,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 469.7,
-    "at": 1798353594
+    "age_h": 473.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -821,8 +822,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 466.7,
-    "at": 1798353594
+    "age_h": 470.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -847,8 +848,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 461.7,
-    "at": 1798353594
+    "age_h": 465.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -873,8 +874,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 445.7,
-    "at": 1798353594
+    "age_h": 449.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -899,8 +900,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 397.7,
-    "at": 1798353594
+    "age_h": 401.7,
+    "at": 1798368287
    },
    "views_48h": 5,
    "retention": {
@@ -929,8 +930,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 322.7,
-    "at": 1798353594
+    "age_h": 326.7,
+    "at": 1798368287
    },
    "views_48h": 4,
    "retention": {
@@ -959,8 +960,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 109.7,
-    "at": 1798353594
+    "age_h": 113.7,
+    "at": 1798368287
    },
    "views_48h": 1,
    "retention": {
@@ -989,8 +990,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 106.7,
-    "at": 1798353594
+    "age_h": 110.7,
+    "at": 1798368287
    },
    "views_48h": 15,
    "retention": {
@@ -1019,8 +1020,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 101.7,
-    "at": 1798353594
+    "age_h": 105.7,
+    "at": 1798368287
    },
    "views_48h": 2,
    "retention": {
@@ -1049,8 +1050,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 85.7,
-    "at": 1798353594
+    "age_h": 89.7,
+    "at": 1798368287
    },
    "views_48h": 1,
    "retention": {
@@ -1079,8 +1080,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 82.7,
-    "at": 1798353594
+    "age_h": 86.7,
+    "at": 1798368287
    },
    "views_48h": 7,
    "retention": {
@@ -1109,8 +1110,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 77.7,
-    "at": 1798353594
+    "age_h": 81.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -1135,8 +1136,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 61.7,
-    "at": 1798353594
+    "age_h": 65.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -1161,8 +1162,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 58.7,
-    "at": 1798353594
+    "age_h": 62.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -1187,8 +1188,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 53.7,
-    "at": 1798353594
+    "age_h": 57.7,
+    "at": 1798368287
    },
    "views_48h": 0
   },
@@ -1213,8 +1214,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 13.7,
-    "at": 1798353594
+    "age_h": 17.7,
+    "at": 1798368287
    }
   },
   {
@@ -1233,6 +1234,23 @@
    "layout": "facecam",
    "length": "20-35s",
    "slot": "22:30"
+  },
+  {
+   "youtube": "uKDqk28hD2A",
+   "streamer": "shroud",
+   "login": "shroud",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 Shroud Funny Moment: Can't Shoot a Taxi #GTA6 #shorts",
+   "hook": "Can't shoot a taxi!",
+   "source": "https://www.twitch.tv/shroud/clip/AmusedOutstandingRavenUncleNox-wX10FdtBq_Kjb5EX",
+   "publish_at": "2026-12-28T01:30:00+05:30",
+   "made": 1798368673,
+   "hook_style": "quote",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "20-35s",
+   "slot": "01:30"
   }
  ]
 }
