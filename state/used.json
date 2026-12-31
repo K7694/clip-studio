@@ -45,7 +45,8 @@
   "twitch:2352588608": 1798353875.1744084,
   "twitch:1502506886": 1798368673.3986983,
   "twitch:3549446325": 1798443214.7832463,
-  "twitch:583279752": 1798443218.263688
+  "twitch:583279752": 1798443218.263688,
+  "twitch:440220914": 1798717576.6289132
  },
  "used_windows": {},
  "last_posted": {
@@ -62,7 +63,7 @@
   "stableronaldo": 1796634654.1723285,
   "jasontheween": 1796634657.8723116,
   "LIRIK": 1796634661.0068672,
-  "CohhCarnage": 1798443214.7832463,
+  "CohhCarnage": 1798717576.6289132,
   "Ludwig": 1796914610.6430695,
   "Lacy": 1797937259.1852543,
   "KaiCenat": 1797937263.909013,
@@ -902,8 +903,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 422.5,
-    "at": 1798442976
+    "age_h": 498.7,
+    "at": 1798717162
    },
    "views_48h": 5,
    "retention": {
@@ -932,8 +933,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 347.5,
-    "at": 1798442976
+    "age_h": 423.7,
+    "at": 1798717162
    },
    "views_48h": 4,
    "retention": {
@@ -962,8 +963,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 134.5,
-    "at": 1798442976
+    "age_h": 210.7,
+    "at": 1798717162
    },
    "views_48h": 1,
    "retention": {
@@ -992,8 +993,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 131.5,
-    "at": 1798442976
+    "age_h": 207.7,
+    "at": 1798717162
    },
    "views_48h": 15,
    "retention": {
@@ -1022,8 +1023,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 126.5,
-    "at": 1798442976
+    "age_h": 202.7,
+    "at": 1798717162
    },
    "views_48h": 2,
    "retention": {
@@ -1052,8 +1053,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 110.5,
-    "at": 1798442976
+    "age_h": 186.7,
+    "at": 1798717162
    },
    "views_48h": 1,
    "retention": {
@@ -1082,8 +1083,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 107.5,
-    "at": 1798442976
+    "age_h": 183.7,
+    "at": 1798717162
    },
    "views_48h": 7,
    "retention": {
@@ -1112,8 +1113,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 102.5,
-    "at": 1798442976
+    "age_h": 178.7,
+    "at": 1798717162
    },
    "views_48h": 0
   },
@@ -1138,8 +1139,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 86.5,
-    "at": 1798442976
+    "age_h": 162.7,
+    "at": 1798717162
    },
    "views_48h": 0
   },
@@ -1164,8 +1165,8 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 83.5,
-    "at": 1798442976
+    "age_h": 159.7,
+    "at": 1798717162
    },
    "views_48h": 0
   },
@@ -1186,12 +1187,12 @@
    "length": "<20s",
    "slot": "06:30",
    "stats": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 78.5,
-    "at": 1798442976
+    "age_h": 154.7,
+    "at": 1798717162
    },
    "views_48h": 0
   },
@@ -1216,8 +1217,13 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 38.5,
-    "at": 1798442976
+    "age_h": 114.7,
+    "at": 1798717162
+   },
+   "views_48h": 5,
+   "retention": {
+    "avg_pct": 99.82,
+    "avg_sec": 55.0
    }
   },
   {
@@ -1241,9 +1247,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 14.5,
-    "at": 1798442976
-   }
+    "age_h": 90.7,
+    "at": 1798717162
+   },
+   "views_48h": 0
   },
   {
    "youtube": "uKDqk28hD2A",
@@ -1266,9 +1273,10 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public",
-    "age_h": 11.5,
-    "at": 1798442976
-   }
+    "age_h": 87.7,
+    "at": 1798717162
+   },
+   "views_48h": 0
   },
   {
    "youtube": "WPvAldi83Tw",
@@ -1285,7 +1293,20 @@
    "teaser": false,
    "layout": "facecam",
    "length": "35-50s",
-   "slot": "22:30"
+   "slot": "22:30",
+   "stats": {
+    "views": 7,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 66.7,
+    "at": 1798717162
+   },
+   "views_48h": 7,
+   "retention": {
+    "avg_pct": 48.95,
+    "avg_sec": 17.0
+   }
   },
   {
    "youtube": "vgg8Z_wXl-w",
@@ -1302,7 +1323,33 @@
    "teaser": true,
    "layout": "facecam",
    "length": "35-50s",
-   "slot": "01:30"
+   "slot": "01:30",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "age_h": 63.7,
+    "at": 1798717162
+   },
+   "views_48h": 0
+  },
+  {
+   "youtube": "9KkBhbggi-I",
+   "streamer": "CohhCarnage",
+   "login": "cohhcarnage",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 CohhCarnage on Free Palestine Talk #GTA6 #shorts",
+   "hook": "Cohh’s Political Rant Reaction",
+   "source": "https://www.twitch.tv/cohhcarnage/clip/DeadInquisitiveRhinocerosPipeHype-QnMRM3h-29LZz7Uo",
+   "publish_at": "2026-12-31T22:30:00+05:30",
+   "made": 1798717576,
+   "hook_style": "reaction",
+   "packaging": "ai",
+   "teaser": false,
+   "layout": "facecam",
+   "length": "50s+",
+   "slot": "22:30"
   }
  ]
 }
